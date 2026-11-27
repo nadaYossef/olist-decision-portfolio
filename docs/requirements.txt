@@ -1,0 +1,12 @@
+
+duckdb>=1.5
+numpy
+pandas
+scikit-learn
+statsmodels
+matplotlib
+pillow
+python-pptx
+xlsxwriter
+pypdfium2
+nbformat

@@ -1,0 +1,5 @@
+/data/
+/outputs/*.duckdb*
+/.study/
+/.venv/
+__pycache__/

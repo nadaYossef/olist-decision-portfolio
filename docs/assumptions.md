@@ -1,0 +1,12 @@
+# Assumptions and choices
+
+1. **Decision scope.** This is a retrospective case study for an operations and commercial audience. Leaders are deciding which small pilot to run and which requests should wait. Conclusions apply to the observed sample and period.
+2. **Cohort.** The default purchase cohort is January 2017 through August 2018. The database keeps all orders, including sparse months at the start and end, for reconciliation. The late-2018 drop in count is treated as a coverage question.
+3. **Sales measure.** Merchandise value uses item price in BRL, excludes freight, and includes recorded item value of later-canceled orders. It is a workload and gross order-value proxy. Net revenue, margin, refunds, return volumes and cost per late order require additional financial and service records.
+4. **Promise comparison.** The estimated field is a calendar date. Same-day arrival is counted as on time. Elapsed stage durations use timestamps and exclude invalid pairs. The lane analysis uses observed single-seller lanes, and the category analysis uses single-item orders for attribution clarity.
+5. **Reviews.** Order-level star metrics use the first valid rated submission with a deterministic tie break. Portuguese text tags describe what the text says. A low-rated order without a text cue or a recorded delivery miss remains unknown in the primary attribution. The stricter sensitivity uses text cues only. The later holdout was deliberately enriched for rare themes and manually labeled within the project.
+6. **Sample sizes.** Rates with n under 100 are directional. Compare volume, exposure, effect size and confidence in the measurement before committing team time.
+7. **Tooling.** The workflow uses local DuckDB, SQL, Python and Excel. The PowerPoint and workbook publish a common database snapshot. Dashboard filters recalculate live from the snapshot, while refreshing raw data rebuilds the snapshot and its exports.
+8. **Planning estimates.** Pilot thresholds and counterfactual impact assumptions are explicit scenarios. No cost saving is booked without test evidence.
+9. **Forecast and queue.** Holt–Winters uses a seven-day period and fixed seven-day test horizons. Daily checkout ranks are computed after a purchase day closes for planning the next shift. Unresolved test outcomes are tracked separately and receive no credit as captured late orders. Offline lift varies by month.
+

@@ -1,0 +1,329 @@
+sample_id,order_id,date,text,split
+1,3d3aa235444c30c308514e51681d8546,2017-12-08 18:40:58,Chegou no prazo certo.. Recomendo a loja.,train
+2,c47922259d4b3e4ebabff76d8dbf3f31,2017-05-30 20:55:46,"Boa noite!
+Já solicitei a troca do produto por propaganda enganosa pois a foto do site e da embalagem não correspondem com o produto que estava dentro da embalagem! Cortina horrível!",train
+3,c33c6f0573546babb3f2ec2f6c1a7825,2017-04-13 10:45:43,recebi o produto errado ja fiz reclamaçao e nao fui atendida pelo contrario a funcionaria ANDRESSA dava risada da minha cara por telefone PESSIMO ATENDIMENTO E COMPLETAMENTE INSATISFEITA,train
+4,dc945d5d50345e370825fcd9653156a6,2017-09-20 17:44:34,"Produto entregue não condiz com o produto comprado, péssima qualidade, assessório veio quebrado.",train
+5,8b39d1c6866286d6ac9326224b43ef95,2018-03-13 19:12:28,"Pedi uma lancheira e não veio, propaganda enganosa.",train
+6,bbe56245f9be98b922ff6c35992ba2da,2018-05-14 21:33:57,Otimo Relógio lindo,train
+7,3b75fec4f1f6f22c7fd68becfadf57f9,2017-04-02 17:39:23,A loja fez a entrega antes do prazo mas o produto veio com bastante defeito de 104 sombras da paleta veio faltando 15 isso pra mim é número bem significante!,train
+8,6423db30ee1e8cbd5d066f414bde1a0e,2018-04-29 12:43:22,Carregador bateria Produto bom prazo de entrega ótimo,train
+9,6e49a3d8325755bd3e9d84d84bd8dbf2,2018-04-29 19:38:55,Atraso grande O vendedor não entregou o produto. Pedi à lannister que fizesse as devidas cobranças.,train
+10,9cd28af4a02dd368c02825e1bf9ea210,2017-12-21 16:18:23,"O produto ainda não foi entregue conforme prazo previsto!!! OBS: Não estou cancelando entrega, mas peço agilidade na entrega do produto!!! Preciso com urgência!!!!!!",train
+11,77941f056519e1f7a848840651b359b2,2017-12-15 20:42:18,"O produto comprado , chegou nos correios , mais os correios mandaram a cartinha de confirmaçao que o produto estava na unidade , depois do prazo . Poderia fazer o envio do produto de novo.?",train
+12,3d47e0476424fd50eb22128e64571e97,2018-04-29 00:14:30,"Elogio Chegou antes do prazo, excelente produto, ainda não usei, mas já vi que vou gostou!",train
+13,23cb56e66a2abb69511896a6aef2aa67,2018-02-22 18:29:52,Só atrasou por causa dos correios,train
+14,08b986f813ffdc9e5872992aaabf796f,2017-06-01 14:53:14,"Sim, recebi o produto correto, e no prazo estabelecido. A caixa estava perfeitamente lacrada e, quando aberta, tudo estava aparentemente normal. Todavia, não este o produto, mas creio que está tudo ok",train
+15,dae67e58d2770b3ab2c43c03b4e76280,2017-08-18 06:17:25,"Estão de parabéns, meu produto veio certinho como estava na descrição e chegou muito rápido. Fiqei ate surpresa.",train
+16,510a16537cf3917d6257795d58073277,2018-04-27 11:27:37,Produto não entregue Ainda não recebi o produto.,train
+17,995392413cee61cc1fcec9807870ea8c,2017-09-24 12:42:09,Então recebi um produto diferente da imagem que vi na internet....,train
+18,08edeac38b68f66bf2e8c3701badde1c,2018-05-21 11:55:11,"ruim muita demora para entregar, um produto tão pequeno.",train
+19,89cbe85970695c78a58dd5f1d0e0fd35,2018-01-12 07:18:01,Já se passaram mais de 20 dias da última atualização e não houve qualquer contato para informar o motivo do atraso ou uma nova previsão de entrega.,train
+20,f9c8a2771f663e15460ae6ba93205354,2017-09-30 02:47:17,"Produto muito barulhento e a velocidade dele ocila muito e trava tb
+Nao recomendo ou o meu veio com defeito",train
+21,b052e6909e7bb217c24f5ac9225176bd,2018-04-17 10:38:09,"RECEBI O PRODUTO TODO QUEBRADO EM CACOS MESMO,UMA FALTA DE RESPEITO MUITO GRANDE ATÉ AGORA NÃO CONSEGUI EFETUAR A TROCA.",train
+22,464cd296e96f72dc09a9601842cc0893,2017-10-27 22:13:25,O produto entregue não correspondeu ao comprado,train
+23,9f451cb2b129195fb4006bfe9f9882ee,2018-03-03 17:08:17,"Ótimo e pratico ... Leve para qualquer lugar e treine 
+.",train
+24,1dab0c0287080d25e4e38d906304268a,2017-07-12 13:00:51,"recomendo e produto já conhecia, é excelente",train
+25,3516e5d5f67c23496363aa89756c4cba,2017-06-06 17:37:38,"O produto tem-se mostrado excelente, só não dei cinco estrelas pois demorou chegar, no entanto, o atraso foi por conta dos correios.",train
+26,e19633c5f388df807021cded7372d3bc,2017-04-15 03:49:33,"Recebi pulseira árvore dá vida vendida por Coçar Brasil com total defeito, sem galhos ,com furos , círculo amassado 
+Já reclamei muito e não há qualquer resposta
+Peço a troca pelo que foi divulgad",train
+27,544789a536e56050d352f95b48062912,2017-11-06 13:54:54,"O MP3 player não funciona, mesmo trocando a pilha diversas vezes. Tive que devolver.",train
+28,e35f0336aa72b7e4c72417d79c385960,2018-04-08 16:24:33,"Produto chegou antes do prazo, extremamente como na foto do site. Adorei!",train
+29,4abe45d3258a19bc521cdd64b940acf1,2017-07-06 14:07:16,ProdutO errado e quebrado,train
+30,8179e1a142b156c4c24a824d0bf0af86,2017-02-10 00:08:21,"Achei,ao olhar a foto q o produto era melhor, q pena",train
+31,57b49374c8a506e6a26dfef7b426f342,2017-11-20 10:09:16,Não recebi a nota fiscal e o toner que recebi está com defeito,train
+32,2f53a7c846aa70472520bd18b081ebbb,2017-09-22 21:53:58,"O produto apresentado na foto não condiz com o produto entregue. O arco não é tão grande e o babado só fica virado para cima, não tem caimento e não tem acabamento em renda.",train
+33,bc0feb6a96ad7552648f4183cb6ecb63,2017-03-16 22:57:07,Produto de boa qualidade e chegou antes do prazo previsto.,train
+34,3d02ec65652eef72551f7d3656206f7f,2017-07-20 11:49:52,Eu ainda farei outras compras futuramente. Gostei muito. Obrigado.,train
+35,7ad884181871bf82929ca14b7225567e,2018-05-25 20:02:25,Regular a caixa veio danificada e com aspecto de velha.,train
+36,a5d877aa32a04e227c66539c822988d5,2018-04-17 01:28:56,APENAS UM DOS PRODUTOS FOI ENTREGUE COM DEFEITO. COMUNIQUEI AO VENDEDOR E ESTOU HÁ ESPERA DO CONTATO PARA EFETUAR A TROCA,train
+37,f0670859ef34f8878debeb534fdcd855,2017-06-02 11:57:23,"O Produto veio correto, porém com defeito. As lentes menores estão trincadas.",train
+38,96ac66ccf47cd62c9c986b5f551b260c,2017-07-08 12:52:32,"Recebi antes do prazo , porém não é como na foto . É bonito , mas bem leve e fino . Nao lavei para saber como fica.",train
+39,549e5c65d1f41cb1c4d307752c3b9eae,2018-05-26 17:09:52,SUPERECOMENDO RECOMENDO. EFICIENTE E RÁPIDO.,train
+40,4185621f3aaf889fde42176d1f902b20,2018-05-30 17:49:14,Não chegou o produto não chegou.,train
+41,2a3a15442d770b77f30d1c2c02be3697,2018-03-21 13:01:02,Não recebi e não tive ainda uma solução do problema. Preciso do produto e hoje é o segundo dia fora do prazo final de vcs. Como recomendar dessa forma? Só se for negativamente.,train
+42,953e5c1feb295e2fc31bcc8ee7a9f58e,2017-03-13 01:53:49,Eu comprei na cor azul e veio rosa.,train
+43,99239be2fbdb186e7285b71a4bd782ac,2018-03-12 16:46:43,"Apenas nao recebi o produto
+Bailarinas",train
+44,04a28263e085d399c97ae49e0b477efa,2018-03-20 18:08:23,"O cartucho ""original HP"" 60XL não é reconhecido pela impressora, consequentemente não funcionou. Além de ter chegado com atraso de mais de 15 dias do previsto. Preciso que seja trocado.",train
+45,d9b4254b30f9bda1e6cb94a67cd42cf5,2018-01-30 21:35:04,"Comprei oito fronhas, mas chegaram apenas quatro.",train
+46,fb38c57228176747d35f4ee92e751b94,2017-12-25 19:04:48,"Produto chegou antes do prazo, conforme anúncio tudo ok, obrigado pela atenção !! Agora minha esposa pode organizar as roupinhas dela é do meu filho.",train
+47,119db78602ec4f8cdb8aa475c1fbf655,2018-03-19 02:20:22,Péssima entrega fiz a compra no dia 13/02 e até hoje 18/03 não recebi o produto,train
+48,f7cb1a22366eb2e46a22d3626871d1d5,2018-05-26 23:58:49,Não recebi meu produto e nem obtive ate o momento explicação para o atraso.,train
+49,c894fad29c885c81201d9bdd80cd68c5,2018-01-09 03:29:32,Não recebi o produto até o momento. Estou no aguardo de um retorno,train
+50,bd692242647dcc885acaafe72c34eae0,2018-01-29 23:38:46,"veio produto diferente da foto , modelo diferente",train
+51,f12ef7eed107de3791b1db5b8cd4852b,2017-10-05 00:08:51,Recebi a cor errada,train
+52,321ccf646a619a8fc722779075ecc6aa,2018-02-10 18:44:22,"O produto veio com o Lula molusco com a cabeça quebrada e não veio as rochas, apenas a casa do personagem citado está em bom estado, gostaria de trocar ou reembolso!",train
+53,171d4e3d9d9ef65b03328734b287170b,2017-04-12 18:14:14,A cor do produto no site é mais claro que o produto físico! Parece ter diferença no tipo de tecido!!,train
+54,025830a006d984bf712a8c6a1eca41c0,2018-04-01 05:10:08,"Estou aguardando meu produto chegar está em atraso! 
+Mas já recebi outro produto antes queria saber porque esse não chegou?",train
+55,52b8659b9d786b77d4e4f25c26ed0b91,2017-07-23 23:33:26,Recebi muito antes do prazo....as bolsas são grandes e de ótima qualidade. Amei.....,train
+56,1cc21285010bbdedb27bdf5995367df5,2018-05-20 12:24:47,Erro na entrega Recebi produto errado e não consigo retorno da loja! Continuo sem meu produto!,train
+57,8c2a179300bd39a4eb4ef85647f8a68d,2017-07-09 05:38:38,"Site dos correios informa que foi entregue, porém o produto não foi entregue.",train
+58,ca7d7c95b0f170aae8a2ee59e2f24f66,2017-03-12 12:06:40,Meu produto está em atraso era pra ter sido entregue no dia 10/03,train
+59,cf93d49a9e8e671eb28c9eab24cf0f39,2017-11-11 10:25:52,Produto anunciado não condiz com o aparelho,train
+60,5f9d46795c3126674e52becb3a1a517f,2017-07-22 13:16:19,"Por enquanto chegou só um produto, e de cor errada, pedi verde e veio rosa, mas como eu vou mudar precisei usar dessa cor mesmo, enquanto o outro está escrito que foi entregue e não chegou.",train
+61,7fc19fa60f9bb0d99b980a47eee3ec28,2018-05-11 05:48:31,"Não gostei do produto, na foto demonstra ter boa qualidade, mas pessoalmente deixa muito a desejar, totalmente diferente da foto apresentada, publicidade enganosa.",train
+62,a63e4b82c362c488802abe5a133440aa,2017-08-13 04:40:07,Na embalagem consta que é de 500mg porém cada cápsula tem apenas 75mg. Propaganda enganosa.,train
+63,9100ea91afedf9030ae77fe3871d7df6,2017-06-20 00:39:32,"Estou preocupada pq recebi este e-mail perguntando se já recebi meu produto. Porém, o mesmo ainda não foi entregue. Entrei na minha conta e o produto está sendo dado como entregue desde 16 de junho.",train
+64,38ac62af1b354671501c9bbfc55bf187,2018-03-13 01:32:06,"Boa noie o produto foi entregue na cor errada , eu pedi na cor preto e veio branco . Lamentavel .",train
+65,900ee0470f53ec2e4e4a50a57b06a85a,2018-01-31 23:10:35,"Fiz a compra de 2 controles remotos da Samsung e me entregaram controles falsos.
+Não recomendo pra ninguém.
+Propaganda enganosa.",train
+66,1b808946f01b032c2ff882e814352ef5,2017-10-06 11:42:39,"Recebi a cor diferente do que comprei, comprei rosa pink e veio rosa claro.",train
+67,2f669767ce462a3c52c5e53561229252,2018-03-17 18:55:21,Muito bom entregou antes do prazo site 100% seguro eu recomendo.,train
+68,dc15b9e0016b708d301f392106b5dd8f,2017-08-22 13:11:41,"produto excelente, entregue antes do prazo recomendo",train
+69,08688e50bd932bdbd480bb25e55c70de,2017-11-24 21:25:11,"a capa veio de cor diferente da que eu pedi, e a película não é de vidro, e ainda por cima está torta",train
+70,9371ddc98fdf148feec83c1ddbdaaef5,2018-01-31 11:40:29,"td certo , recomendo essa loja c certeza",train
+71,3be9883ba4ef261dc194228abc739d0c,2017-02-06 02:50:49,otimo produto entregue muito antes do prazo,train
+72,450c49623c365a4edcf0c5a2c93aa7c9,2017-02-22 14:05:09,O produto foi enviado com defeito.,train
+73,97bb7e5d1176813061e12ca420b8a8e2,2018-01-02 15:30:26,"Super atrasado a entrega , prometeram em 12 dias e até agora não chegou 02/01/2018 era um presente , agora já perdeu o sentido",train
+74,d0acc83d2ff6361a1b46385f475b723c,2017-07-28 20:34:10,"Produto veio com defeito e não aparentava ser original, entrei em contato e aguardo retorno.",train
+75,1826d3b62380835469288dcc78f382ca,2018-02-09 11:34:28,"Uma fofura, comprei mas duas cores e o relógio branco tem a personagem em rosa fica uma graça",train
+76,43e1069a30462196f230706e01f65785,2018-04-04 10:30:44,"Produto atrasado, loja não cumpre o q promete.",train
+77,ecfa045372b27e442363234001d022bc,2018-03-26 17:32:40,O pedido chegou antes do prazo estipulado e veio certinho.,train
+78,ea5cec9447a41351dabd449056d1992a,2018-05-31 19:00:20,Não chegou Nunca chegou o produto,train
+79,4d8662c2c25b6afb4e8fd8f9ee247d84,2017-12-06 15:21:09,"Minha opinião é que foi propaganda enganosa, mostrou um produto e mandou faltando peças, isso não está certo.",train
+80,88bfffb703ac4ca796838e203eb033b2,2018-04-18 12:32:36,todos os outros produtos foram entregues no prazo. Porém esse está em atraso e tenho evento no dia 25/04 e estou contando com o material,train
+81,68cf1c197f0444a28730011879182f7a,2018-03-16 00:01:10,o site não atualiza as informações e não tem como reclamar que a mercadoria ta atrasada uma merda,train
+82,1d4e3c08acd5f70230aa904ef3cb86e3,2018-03-15 12:07:58,Bom dia! Até o presente momento o meu produto não foi entregue.,train
+83,ad9e44af42db38670b57f8df1451b739,2017-05-16 19:41:25,"Produto muito diferente do anunciado. Costura mal feita, enchimento torto que deixa a cabeça dos filhotes com uma aparência muito estranha. Um veio até de cor diferente do personagem.",train
+84,7a0ecc0527498cda50b7221629978975,2018-01-26 06:08:11,"O produto chegou antes da data prevista e muito bem embalado. Porém, veio na cor errada. Quando fiz o pedido, solicitei o modelo de cor preta e veio o modelo de cor branca.",train
+85,cb40a144b2a39d4d5111f04b9a57ca92,2018-05-08 11:27:34,PRODUTO CHEGOU C AVARIAS Até o momento ninguém retornou minha solicitação de reembolso pois a película veio quebrada !!!,train
+86,ccc1002577e950545f551f79bd3cf01c,2017-02-22 11:07:46,"Comprei um produto e ele não era o mesmo da foto. E, por não ser o mesmo, ele não funciona. Estou tentando entrar em contato mas nunca consigo. Praticamente impossível.",train
+87,1e219f956f9c6addbb50e09227473228,2017-12-20 09:58:09,Nao recebi a entrega,train
+88,6283d2cb264f76928dffd1faf0f5ff33,2017-12-19 13:08:10,recebi o produto errado nunca tinha acontecido isso estou acostumada a comprar tudo pra minha casa online escolhi um tapete liso e veio um super diferente do que escolhi agora quero ver como vai ser .,train
+89,434061e3b7fa3c393982a25fe1664a57,2017-10-20 22:48:36,"Adorei as pendentes, só uma veio com um pequeno defeito",train
+90,1c6fa4d79455e9a037cc62611a4b4f6a,2018-04-20 09:09:02,Não sei porque as lojas insistem em mandar os produtos pelo correio! Todos atrasam.,train
+91,3044d11f2c5790298aa2fa9959961876,2017-07-16 16:33:50,"Recebi o relógio, antes do prazo e agradou bastante. Satisfação plena.",train
+92,514b4450547a198b2000fe570c522277,2017-12-31 12:47:38,"Compro no shopping a anos, nunca atrasaram um pedido muito pelo contrário sempre chega antes do prazo.dessa vez não chegou até agora",train
+93,67228f8fd24ee1eaa3f42b406c2339e7,2017-12-27 16:45:49,"Não recebi o produto até hoje, espero que seja resolvido o meu problema.",train
+94,d2881983257f5db81d89259c7d0c6012,2017-09-20 11:23:46,Muito bom.só achei um pouco pequeno mais nada de mais,train
+95,1594082890bd7c4672ab9c9e4949f305,2017-09-26 11:26:36,"Produto muito bom, superou minhas expectativas!!!",train
+96,2c4f5d63471424bab535f4ff1051823d,2017-08-30 10:51:30,"Bom produto, entregue no prazo.",train
+97,87e145665c1cdfcec92e9e74e2469cfc,2017-09-15 11:42:54,Gostei muito do meu produto e chegou antes do prazo.,train
+98,e5aa5f4a57e17b84c24cd5d71905ebec,2017-10-23 09:17:10,"o produto veio na cor errada, preciso de troca conforme contato anterior, pois era um presente de aniversário para meu filho",train
+99,5ad5a009431bd3f53d623de6ca712cb4,2017-05-10 01:41:37,O produto não foi entregue no prazo informado. Porém a empresa me enviou por Sedex para que não ficasse muito longo. Sorte que eu não tinha pressa do produto. Minha avaliação fica como média,train
+100,b6e3915b3670164d7ff568eb2db3aa88,2018-05-22 14:12:22,"Muito bom Amei o produto, entregou antes do prazo. Muito feliz, minha filhinha de 7 meses amou.",train
+101,74f04ddd0bd65a396c7210db1e0d1259,2018-03-04 11:47:10,excelente experiência de compra. Obrigado,train
+102,1f2add19935fc1d5e1b372fb638d8c6a,2018-03-15 20:41:18,esta tudo coreto oque eu pedi,train
+103,626389ec53cbe508339cbc2ad3a4787b,2018-05-20 16:00:21,Cuidado com a voltagem O anúncio não diz nada sobre ser 220V. Me lasquei!,train
+104,8cf199d4f67bb071f1256279824fafd6,2017-12-26 09:54:25,"Recebi o produto, porem não gostei do produto, bem diferente da foto.
+Estou solicitando a devolução.",train
+105,1af064a7e948651d963cb35703ae3a55,2017-12-05 10:31:08,"Foi enviado um produto que não corresponde em absolutamente nada com oque comprei.
+Com fortes indícios do engano ser proposital.
+Nem mesmo em sites de televendas menos expressivos, ocorreu tal fato.",train
+106,155b201ebf7d8510e7cba0659dc01ecb,2018-05-20 23:48:01,MUITO BOM!! Produto otimo e de boa qualidade !!,train
+107,5b6509178158833cfd66adceba26fd4d,2018-05-24 18:58:21,Vanessa Parabéns entregaram até antes da data e chegou oque eu pedi certinho 😍,train
+108,e077480e5c55c37d64833e295eab9b3b,2017-07-31 00:54:27,"As medidas não correspondem às descritas na informação do produto. Tendo 2cm a menos na largura e comprimento. 
+ Quanto aos puleiros externo não tem um encaixe adequado dificultando a fixação.",train
+109,078c2d9bb7e5905e870838448db0d3b3,2018-04-02 17:47:34,Nao recebi a capa para travesseiro. So veio a capa para colchao.,train
+110,7c3b51d43ff0ed3ecf74550b124dde61,2017-08-16 16:37:12,Verdadeira propaganda enganosa. Produto de péssima qualidade. Réplica horrível.,train
+111,472a3f46db7801d68e2bee1628b82828,2017-05-12 01:13:27,"Muito bom a entrega , super rápido !! Dentro do prazo é bem antes !!",train
+112,6fccc57f4270cc3628193bd168efc780,2017-02-18 18:08:31,Produto chegou bem antes do previsto,train
+113,df6ab6dda739712cd11176b2d63e4575,2018-04-30 18:46:29,super recomendo Otimo entrega super rapido,train
+114,61685f5d646af5b5f7fbba31e885c7ec,2017-07-21 19:35:59,"Uma cortina veio com defeito e a outra a cor é muito diferente da demonstrada pelo site,",train
+115,8a9c92e30e40b3396b2b697f38273972,2017-07-26 20:25:48,Entrega rápida e bom produto.,train
+116,bb7f386eccdada8610770251d6698b13,2018-04-06 01:33:04,"Recebi o produto até dentro do prazo, mas foi um desperdício de dinheiro. Material super fraco, luz interna péssima, quase não dá pra ver as horas. Não condiz em nada com o anunciado.",train
+117,567694848ecdb6633bef4b3b48bbc4d2,2018-05-30 20:46:04,"Ótima Produto entregue com sucesso, no prazo, excelente produto, a loja está de parabéns.",train
+118,08a547386e268879b689fca252e6a334,2017-12-16 18:16:46,"Não recebí o produto, e mesmo tendo comunicado ao baratheon o que ocorreu me recomendaram aguardar 02 dias que a loja me contataria e isso não aconteceu. Exijo uma solução imediata.",train
+119,55ada6f0482ec84582a6de972bf57dd9,2018-03-21 00:10:15,Tdos estão de parabéns...,train
+120,89b0e57c47e090334a13fad8d382246e,2017-11-30 12:48:22,Eu precisava de uma capa para Galaxy S8 edge sem ser o Plus. Veio para o modelo errado o Plus. Quero devolve-la não tem funcionalidade pra mim.,train
+121,d1e0a6cc55d1db3058bb6803fc08ccc3,2018-01-24 21:17:20,Recebi o produto bem embalado e no prazo informado.,train
+122,d523e3017b5b43a3ce38bfc92347c050,2017-11-26 10:14:23,"Recebi o produto com cx aberta , sem lacre, sem nota fiscal, sem pedido de compra e com remetente diferente do anuncio. Quero devolucao do dinheiro. Descontentamento",train
+123,871586e5b572f8c5d8b07b091e396e6e,2017-06-25 17:17:56,O calçado demorou para chegar e já havia sido usado. O solado estava como se já tivessem usado.,train
+124,dbf28dc3dffa48ddd066ad50c10c54e6,2018-03-02 23:26:26,O produto chegou porém atrasadíssimo pq era presente,train
+125,739b9020863344c26e8215b55208591e,2017-10-30 03:47:45,Muito obrigado pela a excelência entrega sempre no prazo,train
+126,bd1e185a530c014794c02ee3d2d61a68,2017-04-19 23:55:25,Muito bom!!!,train
+127,adbd608bc3c4a0f50224fa3b9543f791,2017-05-19 02:37:00,Recebi outro produto que não o que eu havia pedido.,train
+128,8f4350670751e101afb4d732a2ec8ac8,2018-04-23 13:29:47,como vou avaliar a loja se eu nem recebi o produto ? ???????????????????????????????????????????????????,train
+129,3fdefa9c3acc81330a96d4a049368155,2017-06-08 11:36:54,Recomendo a todos,train
+130,6c30b488cb5cc67b2731e01894825ed6,2017-05-22 12:53:36,Produto entregue fora do prazo previsto. E com medidas diferentes da descrição da pagina na web.,train
+131,38e58cdf27a57490e8945bd9f8150e45,2017-12-29 09:45:51,Não recebi o meu pedido ate agora estou esperando e nada........foram mais d 20 dias e ainda atrasa....francamente....,train
+132,ca512c4d6486887e158c4400d6406c19,2018-04-21 11:14:22,demora na entrega (ainda nao chegou fora do prazo),train
+133,2f3adad02b8b0314fd094fac9fe907b7,2018-05-12 19:52:45,Recebi o produto errado comprei um modelo e veio outro,train
+134,778d6f8f92b218606a82dc5d2f5221e2,2017-12-26 20:46:16,"Estou muito chateado com a minha última compra no site,hoje já é dia 26 e ainda não recebi meu produto.",train
+135,3f7e2597afafe07f94a15e7f5da01135,2018-05-16 19:12:06,"Produto diferente Olá, a descrição do produto não corresponde com o modelo recebido",train
+136,d1ca0c1c5f78ecd17ab721d805629eb7,2017-06-29 11:08:23,Não recebi o produto. Não recomendo!,train
+137,bbcde37a6b3008557c47e31e37523380,2017-11-04 17:10:00,"meu pedido veio errado, veio outro produto.",train
+138,aeb5c78d2d8968b2a53ac5d6a554cdb4,2018-01-28 18:19:45,A embalagem chegou toda danificada. Tanto embrulho quanto a caixa do produto.,train
+139,170080bcc0fb2580b853e32c5c579d5f,2017-06-26 04:31:19,"Já comprei no stark e nunca atrasou essa é a primeira vez que tá tendo atraso , mas justificaram o porquê, mas ainda não chegou, no aguardo!!",train
+140,1eed3691b23af50a487c4f8828287734,2017-07-29 23:29:00,Pena que o prato veio quebrado.,train
+141,981169eaa134f634b547095d9321e3dc,2017-12-18 12:00:32,Recebi o produto no prazo. Veio com defeito mas a lannister já esta providenciando a troca.,train
+142,6674020dce60ac29b7de0ffa6d2c34e6,2018-03-17 03:51:07,Ainda não chegou! Estou insatisfeita.,train
+143,32fef9bb0f0402350b640eb6f13dbe09,2018-04-06 00:40:18,Tem mais de um mês que comprei o produto e ainda não recebi. A gente paga na hora mas ninguém da nem satisfação quanto a entrega. Muita falta de respeito.,train
+144,aaba8a4672d1dc9afd30ac83b4c024f0,2017-09-23 18:25:22,recomendo tanto a loja como o produto.gostei,train
+145,c3cc4bb65cb5500dceaf8b5f9938c90a,2018-04-22 01:03:14,"Só que o controle não funciona todas as funções da minha televisão. Acho que não é o original, mas enfim funciona as funções básicas.",train
+146,9156fc69417fcbcd95042aa80d9eaaab,2017-10-29 11:37:11,Recebi o produto diferente da foto e faltando uma tesoura.E ninguém até agora resolveu para mim! Não recomendo! Não comprem!,train
+147,ab49b594934a5f49ee9194704347e602,2018-02-10 09:54:04,Entrega rápida produtos bem acondicionado embalagem lacrada e com todos os itens em perfeito estado,train
+148,58c3b9078e5980f72acd38350898f93d,2018-02-17 16:29:00,"Loja de confiança e entrega dentro do prazo porém por falta de um SAC fica complicado de resolver alguns assuntos,em relação a mercadoria fiquei um pouco frustrado por ser um produto de baixa qualidad",train
+149,d784639512baf997ba554af514e51246,2017-11-11 14:47:57,Comprei o telefone mas veio com uma cor diferente comprei um azul e preto,train
+150,f30fa14e2b0495b15843f4fa7e1287b1,2017-03-20 00:03:09,O produto não foi recebido,train
+151,fc1b451bcd04f122c92cae4e31a12eae,2017-12-19 07:04:32,Aguardo recebimento,train
+152,4140060a1718f4c780ee5a5459298e3f,2018-03-21 17:43:47,"Recebi o produto errado, ao tentar entrar em contato com a stark não obtive sucesso. Tentei entrar em contato com a empresa parceira do sub Marino e tb não consegui. o telefone restrado no CNPJ na",train
+153,6919ebfc042d621a6e860d2b4e26210e,2018-02-20 14:58:40,"produto diferente da foto anunciada e entrega feita de maneira ridícula, sem proteção o produto ficava solto dentro da caixa. Parece que nem trabalham no ramo kkkk amadores.",train
+154,a151248b1f51c21684d1a9a65a2c04b2,2017-06-26 23:22:58,Produto embalado com todo cuidado e entregue antes do prazo. Perfeito!,train
+155,6bdd3d39bb6fb16ef69ef3141a3b13f6,2018-04-05 21:50:13,"Apenas achei a cor muito diferente do anúncio, mas sem problemas! Produto de boa qualidade",train
+156,93dc7c78fb2b4efe25f1ed813f84992a,2017-05-04 12:15:44,O produto está atrasado,train
+157,b2f01d619b5557f295317bca57f07471,2018-04-28 00:16:58,"Veio com defeito na pintura e a qualidade do produto tb não é 100%, mas pelo preço já imaginava.",train
+158,792759a41151d6118cddc7b809c9da2d,2018-01-03 13:25:40,"Não funciona, solicitei a devolução estou no aguardo. paguei pelo frente e empresa mandou o correio normal entregar sem que ng recebesse, resultado o cachorro recebeu a encomend",train
+159,04c377db9e026afed8d38404a910c00f,2018-03-08 21:58:56,"Ótimo produto, adorei, chegou antes da data prevista para entrega, porém tive que ir buscar nos Correios e só me comunicaram isso 1 dia antes do produtor retornar para o fabricante.",train
+160,82171257a2cb92f1a042bbca64864a08,2018-03-20 11:17:13,"OS PRODUTOS ANUNCIADOS NÃO CORRESPONDEM AS IMAGENS APRESENTADAS EM SUA DIVULGAÇÃO,PRODUTOS DE PÉSSIMA QUALIDADE, NÃO GOSTEI.",train
+161,341ec2709ac1eea8f492c24d31a06942,2018-01-11 11:58:16,Meu produto veio com defeito e comprei um e veio outro no lugar,train
+162,afde4304cb6e11145784b6ea2126bb33,2017-06-06 09:25:17,"não recomendo, não recebi o produto que comprei mandaram outro produto e ninguém resolve, um lixo de loja, não comprem, um desrespeito com o consumidor eu nunca mais vou comprar nesta loja.",train
+163,28e69219369607a9fc2403113041677c,2017-10-06 10:49:26,Um dos relogios viram com defeito preciso fazer a troca.,train
+164,b0f7f772e95fb0f8845c40700290a813,2018-04-12 00:02:06,"Estou tentando o reembolso da compra, uma vez que tentei realizar o cancelamento da compra e o site não permitiu. Já devolvi o produto conforme orientação e não recebi nenhum retorno.",train
+165,6317c6fb9c91943963e275a6cbe1867b,2017-06-08 23:34:28,"Produto não condiz com o especificado no anuncio, produto não original sendo que promete ser da Matel,hasbro.",train
+166,1d93ea147657027165c888212671758c,2017-04-29 20:13:28,Gostei do jogo de toalhas de banho que encomendei só que veio dois jogos dá mesma cor e eu tinha pedido um jogo de cor vinho e outro azul.,train
+167,bcf5665129063675d2d1006d95d3c813,2017-03-03 10:05:04,"O produto foi roubado do veículo dos correios. O vendedor reenviou um novo produto.Ainda não recebi, por isso estou avaliando a atitude da loja em me contactar e apresentar uma solução.",train
+168,8b9ba2ff8ffd0a83f05139ed2a1a458a,2017-04-11 18:39:08,"Relógio lindo, entregue antes do prazo, valeu a pena!",train
+169,01d48ed99667ce49eaeaa7980a31b987,2018-03-29 11:06:46,"Não recebi o produto até agora é não falaram nada como vai ficar, quando vou ter o dinheiro de volta ,ou o reenvio do produto porque tem quase 30 dias da compra e continuo sem saber. Não recomendo.",train
+170,2d707687709e7c9a3ba4c8c1749afa6f,2018-03-12 11:27:42,bom dia não sei se foi os correios que atrasou mas o produto demorou demais para chegar,train
+171,fcabe539367ad08049d814361278560b,2018-02-05 12:30:29,recebi o produto errado e pedi a devolução já faz Muitos dias porém ninguém me respondeu até hoje. Estou até agr com o produto errado.,train
+172,7626f6090f351b8bd1e090dae74e0905,2018-01-24 14:40:14,"o produto chegou quebrado e com marcadas de já ser usado, estou tentando fazer a troca e não to conseguindo",train
+173,78ebe5bf2d56685f5b1e6895cfd941e2,2017-05-28 01:24:27,"Péssimo produto! Os que são vendidos nas lojinhas de 1.99 talvez seja mais satisfatório! E ainda veio um quebrado, mesmo estando bem embalado, ou seja dá pra pensar que já foi armazenado quebrado",train
+174,e80c013ed85f10721afbdeb2808bf4b7,2018-05-21 18:56:30,satisfeito tudo de acordo,train
+175,9ee391a01004a9f330f16ebf9f7f0966,2017-02-09 10:12:40,"O produto e a ótima qualidade, porém veio na cor errada.",train
+176,d8bd004470081a1d36e3fc745cd96951,2017-06-22 14:50:30,Comprei e eles não tinham o produto.,train
+177,be9544c2dfb58675d21a0a735fa1d32a,2017-08-25 09:28:40,"Recebi, porém com atraso na entrega. 
+Mas produto chegou com tudo ok!",train
+178,3ad46319c286aebb25e3121f815b73fb,2017-12-14 00:14:26,"Sempre compro nas lannister , profissionalismo acima de tudo, entrega antes do prazo e bons produtos.....",train
+179,df1673f73c6ab875ce62808a1e5e460b,2017-08-09 18:08:30,"Belo atendimento, Otimo profissionais e otimo suporte",train
+180,b0e07744a89c97ec7dc4be61ddf6a5ac,2018-04-13 18:23:32,"Tenho dúvidas se o problema é com o fornecedor ou com o entregador, pois na operacionalização da compra beleza, já quanto ao tempo de entrega (via correios) tudo atrasado.",train
+181,323c0a5365ebdafdd12959475e60b057,2017-12-10 17:27:07,"o produto é mt bom mas so chegou um cubo o 2x2x2, o outro cubo maior o 4x4x4 nao chegou",train
+182,a3016f532570aae9cecf667e2a6e06ff,2018-05-02 05:25:26,PRODUTO ERRADO SOLICITEI OUTRO MODELO E COM MAIS ML,train
+183,90bd4466c2905d7b5b56370149e62bcc,2016-10-22 21:10:00,Recomendo este vendedor.,train
+184,2fa7634ce48dabd9f75b76ab8c55a9b6,2017-05-27 11:17:50,"Os pincéis vieram amassados, não condiz com algumas fotos, mas condiz com a descrição. São fracos, não cabem na case e um veio descolado",train
+185,5cec9f898cf8a71f4314b026ea1c527b,2018-03-16 01:32:41,"O produto é ótimo, mas infelizmente veio com uma parte do acrílico danificado",train
+186,6ff9b38c8aa7da472c0047b2d4c82a19,2017-12-27 01:28:35,Recomendo pois foi simples comprar e receber meu perfume preferido tranquilamtranquilamente em minha casa e melhor ainda com um preço bom.,train
+187,ceebc99a4b5d7dcfe5b9557acc7f26e5,2017-12-21 11:35:16,produto bom recomendo,train
+188,c56d2279b4db3e7028c3d647e709cee9,2018-04-30 19:06:43,Ruim Recebi o produto errado. Solicitei a troca,train
+189,3cd99cd38f3f27164941ce0ade8d2a5f,2018-02-27 13:18:15,"O produto o qual comprei apresentava um conteúdo de 250gr, e o que veio 125gr. Propaganda enganosa e me sinto desrespeitada como consumidora",train
+190,ad2cb7174d08a12cbc905429e2027c96,2018-05-21 22:37:47,"10 A entrega foi antes do prazo previsto, observação : comprei 4 foram entregue dois , os outros dois estão a caminho!",train
+191,9beb8f36f52444f84ec529e84439522e,2017-10-20 00:11:11,Parabéns cumprir com o combinado,train
+192,084ded1a75b230fac5331c786694ab7f,2018-01-12 09:48:42,Recebi antes do prazo de entrega.. Muito bom,train
+193,6c98fa39891b33399785aeac3d7ee926,2017-03-26 15:25:43,"A entregaga foi prometida em um certo tempo. depois apareceu que estava atrasada e seria entregue no dia 24 de março, até agora nada. confirem a voltagem que é de 110 w.
+Não posso avaliar esta empres",train
+194,791a044148a5de3317595143ddcbd844,2018-01-22 10:57:58,"eu fiz a compra da cadeira porem recebi outro produto que não corresponde ao meu pedido.
+exijo o cancelamento e a devolução do meu dinheiro.",train
+195,6bfc71c2f11f45fc225b1e1476d0b6cd,2017-03-30 00:13:11,"Comprei uma maleta modelo Paris e veio uma maleta de um modelo diferente, comum que posso comprar em qualquer loja. Se pudesse não daria nenhuma estrela. Desrespeito.",train
+196,d6352e09945d985e2d2ef82baed4cec0,2018-04-04 04:37:19,"A entrega foi um atraso total. Tive que comprar o produto em outra loja, e chegou antes do este. Agora quero fazer a devolução.",train
+197,2e3d96522c8c378d4135c12a65c977aa,2017-12-20 12:11:32,"Não recebi meu produto, não me dizem o q aconteceu, so tenho e-mail dos correios dizendo q meu produto não chegou em Fortaleza, ja tenho 2 protocolos abertos e não tenho respostas.",train
+198,a4036614de2d233c7d7b9a4a716d3753,2018-01-05 12:18:26,Fiquei aguardando o produto e ainda não chegou. Comprei antes do natal e informaram que entregariam até 27/12/2017. Atrasei até a minha viagem por causa dessa entrega. Volto de viagem 08/01/2018 Att.,train
+199,dd42374a06906225a225f1e6edfed9b0,2018-03-08 11:25:12,"faltou manual de instrução, algumas peças sem saber o que fazer",train
+200,0ad0daff42cf44b50d0bac4c64722e4f,2017-05-13 19:51:05,Recebi o Kit e veio faltando o condicionador ! Estou muito triste e aguardo uma solução!,train
+201,e8e4a765ce457977a526f6caa4de22dd,2018-06-23 00:11:58,"Ótimo, mas eu achei que vinha com o cabo da tomada",test
+202,b2055cac51ad40754138bfed4d778344,2018-08-08 21:31:28,Produto ruim Setup é chines não funciona corretamente.,test
+203,652e395eca81cbe843ef95202a101cf0,2018-08-01 13:31:03,"Erro de produto O produto entregue é diferente do produto comprado no site e diferente da foto do produto no site, além disso, não é compatível com o aspirador de pó Electrolux Ergoeasy Titan.",test
+204,3f6da1442aba80bcf61179602dfab9ca,2018-06-09 09:33:46,Produto com atraso. Não por causa de greve de caminhoneiros pois comprei um outro produto igual em outra loja e já recebi.,test
+205,119060af27b04f5fae8b2b0e27eef7f9,2018-07-09 18:18:46,"Péssimo Não lê os dvds e cds, quando tentei fazer a troca no site travava no exato momento de finalização da reclamação . Por fim cansei e perdi meu dinheiro.",test
+206,b399c199121f7dd129d7a6f908b95fc9,2018-06-08 14:25:43,Sei que o atraso da entrega ocorreu em virtude da paralisação.,test
+207,fb05a4b251a54957ff9a86d515f98289,2018-06-12 23:44:36,"Produto chegou um pouco após a entrega, mas estou satisfeito. Acredito que a greve dos caminhoes tenha influenciado no atraso.",test
+208,f4788173ecaa859073b6d2c4a35da40f,2018-07-29 21:53:04,"Produto com defeito O produto veio com defeito e não foi possível trocar, pois não havia como repor.",test
+209,1bf8b5f1e3bc76dcaa6414b170ef3ae0,2018-06-13 02:20:26,"Entrega 100% Muito bom comprar mas lannister, entrega antes do prazo e produto em perfeitas condições, além do ótimo preço! Estou muito satisfeito, ótimo negócio, muito obrigado!",test
+210,0036757472ece3dde52fd4bfd929c90e,2018-08-14 02:57:36,"Mesa com cavaletes Demora absurda para entrega, dentro do prazo especificado por eles, mas ainda sim muito demorado!",test
+211,3ed68fe5074b5593e90e3bc341f2d718,2018-08-29 23:45:58,"Muito bom. Recomendo, gostei da toalha, e a entrega foi feita antes do prazo.",test
+212,648eaf43449457fe1ebea319e2fbb2a0,2018-07-05 21:55:14,"Excelente Produto veio rápido e em perfeitas condições.
+Foi uma compra excelente. Recomendo.",test
+213,3a32345081c149e0850db894cf22dc03,2018-06-06 08:18:53,Só recebi as panelas Não recebi o jogo de colheres,test
+214,f1036577176d907152534984bfd5018f,2018-08-13 12:01:59,3 tem problema com un cartucho o preto nao funciona,test
+215,995b5da66f9cd51fa907e9a10e91054b,2018-08-18 00:43:49,"Estou tentando efetivar a solicitação de troca no site, mas sempre aparece mensagem de sistema indisponível. Produto veio com a cor errada.",test
+216,63271c4f926901533f34d374c4126952,2018-08-01 22:09:19,Protudo diferente da foto Quero devolver produto ja solicitei devoluçao,test
+217,a14df9fc5ca3766de545916e143acb06,2018-07-26 23:20:42,"bom O produto é bom, mas recebi cor diferente da cor que eu queria e ainda não consegui trocar.",test
+218,f3ab2cdf3ea55d54d480a91a967bb501,2018-08-16 14:34:21,Produto quebrado,test
+219,c04bd0a98a1ddaf5a3899c6065bd8e9b,2018-08-20 11:22:19,"Loja recomendável O produto veio bem diferente da foto no quesito cor, bem apagadinha.",test
+220,6e10384d6572f58ba12c848b91299f39,2018-09-01 14:34:07,"não recebi um produto comprei uma garrafa térmica e uma capa de colchão e não recebi a capa, já tentei entrar em contato mas não tive retorno.",test
+221,028cad58dbd393e348c73435f8192919,2018-07-12 16:13:21,"recomendo A imagem da pintura é perfeita, igualzinha do anúncio. Porém, achei o material pouco resistente e não tem acabamento nas bordas das peças. Mas é lindo!",test
+222,9c8e60a3e496cdf773216fa56215dd47,2018-08-15 14:42:52,"MANDARAM O PRODUTO ERRADO Não recebi o que comprei, mandaram outro produto e não consigo contato para trocar pelo correto ou cancelar a compra.",test
+223,eae696a5d4f36a048c3c1e78d611253d,2018-07-17 11:33:35,otimo produto chegou antes do prazo estaode parabens,test
+224,b6906ad8ffc10ced26f9f5850aabea27,2018-08-09 03:41:36,"Atraso na entrega Ainda recebi o produto,já passou do prazo estimado e paguei o frete",test
+225,05522f28f3be3d5e7ef9f09cc0ac35ba,2018-06-22 21:34:21,recomendo excelente produto,test
+226,eaa57ad5c8ee40c146f63a96ebe98295,2018-06-19 14:59:43,Só achei ruim que ele não fica em pé como os outros,test
+227,0c23c36327d99027c61ca570921b0fb7,2018-07-30 11:49:28,"Réplica Infelizmente o relógio não é original, achei uma propaganda enganosa.",test
+228,2b4b4a22de76a4cc703a9d68cb690bae,2018-07-24 23:49:52,"Propaganda enganosa. Uma lástima que lannister represente esse produto.
+Estelionato.Passaros fizeram casa no aparelho.
+Não funciona!",test
+229,dbe2d1c6c34f5c31bb6736e1720c9b7e,2018-08-23 09:43:18,Nao recebi o prpduto Nao recebi o meu produto. Mandaram um outro produto em nome de Vinicius Silva pela loja Techno Gadget (Mega TG) uma barra de exercicios. Gostaria de saber onde esta o produto que comprei,test
+230,b40cc054a1791acddb6215a0472b5a81,2018-06-01 15:48:27,"DESRESPEITO AO CONSUMIDOR ATÉ HOJE A ARMAÇÃO NÃO CHEGOU E PASSADOS QUASE 2 MESES, AS lannister NÃO SE PRESTAM A DAR NENHUM POSICI0NAMENTO. TOTAL ABSURDO E DESRESPEITO!!!",test
+231,d1322489f9218946b75ab9822e92157c,2018-06-16 23:05:36,"REGULAR O atraso e não envio das mercadorias a residência destinatário é culpa da Loja ou das lannister, que cobra por um serviço que não ocorre? Este só ocorreu pq houve reclamação, o outro foi pego EBCT.",test
+232,8a9be36ffd78382f9ac518945e909636,2018-06-14 19:55:11,"Pior compra que já fiz Produto do camelô... 100% Paraguai
+Pior compra que já fiz na internet.
+Anúncio não condiz com o produto.
+
+Quero devolver...",test
+233,8716d097800b4155b24097b15ff45fe3,2018-07-21 23:04:27,Defeito menos de 30 Dias O tapete em pouquíssimos dias de uso começou a soltar pelos e descosturar nas bordas!,test
+234,9b015744ffb8748e8888aa87144186a1,2018-07-25 13:14:25,"## Bom dia.
+O relógio encaminhado foi semelhante, mas o visor do solicitado tinha luminosidade diferente.",test
+235,7adfbf493c629b11e4a3ceb40c136d63,2018-06-17 15:15:09,Gato por lebre Foto não corresponde ao produto. Apesar de conter medidas que não dão a noção do tamanho do produto.,test
+236,731739da258b5bf19d913f4c7dc53a3f,2018-06-17 23:58:57,"péssimo além de ter sido muito mal embalado sem nenhuma proteção e por isso chegou completamente danificado, a mesa é bamba e o apoio para o tampo é ruim e fica escorregando, tive que improvisar.",test
+237,b9d42d3c4b0b357f92488c43be786520,2018-07-28 16:57:21,Relógio falso O relógio recebido não condiz com a foto do anúncio. Creio que o relógio seja falso! Entrei em contato com a loja mas até agora não obtive retorno.,test
+238,52550cee1dda83b2c06260891897dc60,2018-08-31 09:21:42,Não chegou no prazo dado.,test
+239,8f5b71cb7b725a21f373cf39ddf4bfbb,2018-06-14 17:03:56,"Otimo Produto conforme o anuncio, bem embalado, entrega rapida.",test
+240,f099d41ba0914d00926083362cea3299,2018-06-14 19:26:00,"Super recomendo Gostei muito, chegou bem antes do previsto e principalmente pelo fato de se tratar de um presente para criança e vocês terem tido o carinho de embrulhar com papel de presente... Muito legal! Parabéns!",test
+241,a6a81ef0cba0e11e230b4d19a6e8c559,2018-07-26 19:33:29,Ainda NAO recebi o produt O Produto não chegou.,test
+242,74d57affde20203d533384dafa37f324,2018-06-07 00:11:34,"Compra pen drive Produto de boa qualidade, comprado e entregue em conformidade com as especificações",test
+243,31ce9e3b5b94389a0b2597743083ff98,2018-06-07 02:25:19,Ótimo produto... ótimo vendedor!!,test
+244,10e2410205407d25bc85d047ca583cdc,2018-08-20 22:50:04,Muito boa Recomendo e um bom produto,test
+245,37e7875cdce5a9e5b3a692971f370151,2018-06-09 18:44:02,"Muito bom. Recebi exatamente o que esperava. As demais encomendas de outros vendedores atrasaram, mas esta chegou no prazo.",test
+246,4da937ffa1e058f52a9eeb89187d65b5,2018-07-27 20:16:13,"O relógio não funciona Entrega no prazo, produto correto, mas o relógio não funciona",test
+247,44fb0b3fb29ddaedf3fe5bd4a99e7495,2018-07-28 23:58:51,"Produto Recusado O produto chegou a ser entregue, porém foi recusado, poisja havia cancelado por ter comprado o tamanho errado!",test
+248,2baf80a0f30b1660ef1d0653314c04dd,2018-07-05 19:17:00,falta uma cortina e um tapete,test
+249,f3ac96719aada8e7d197ff55ddea4d12,2018-08-25 14:56:05,não recomendo O produto não é aquilo que pensei. Parece imitação bem barata.,test
+250,6eb5748888c6dd2345d8654d18fef604,2018-06-28 10:43:56,"Boa Gostei muito do produto, porém chegou bem atrasado, na vdd no ato da compra dizia 19 dias e depois foi para um mês, se for se basear no um mês chegou adiantado, não veio embalada e estragou toda caixa",test
+251,9004b30a5d18b572f851753f41d795c8,2018-07-26 01:57:18,Recomento satisfatória.,test
+252,b6e1870851fc18da0ef1cafe7b7360c1,2018-08-13 08:58:43,"Os frasco vieram todos danificados parecendo produtos clandestinos, muito diferente da propaganda",test
+253,2f051c48f79c5d8bd789e2f51f24700e,2018-08-24 18:21:51,O Produto é bom O único defeito na minha opinião é o material q reveste o interior q deixa a roupa cheia fiapinhos se for uma roupa preta nem pensar!! Vai ficar cheio d fiapinhos brancos. Mas o produto em sim é bom,test
+254,f89e956a35c0e20d28eec0b54ed8a86c,2018-06-08 11:31:49,"prazo dá entrega No dia 04/05/2018 Comprei no site das lannister com o frete um pouco maior, porém o prazo de entrega menor entre 17 e 23 dias.
+Pois é presente que que eu entregaria no dia 01/06/2018; ainda não rece",test
+255,4e724a5cf81fb255b3e27cca2632e90f,2018-08-11 14:19:51,Parabéns! À entrega foi feita com sucesso . Estou muito satisfeita!,test
+256,b0cb43bc4638d44188430b7d42b35866,2018-08-09 20:44:47,"Produto trocado Não recebi o produto ao qual encomendei! Recebi outro, que não era do meu menor interesse, no local.",test
+257,4048279d4b6d7122d030e5487857a305,2018-06-23 01:12:28,"Produto chegou quebrado. Simplesmente assim, uma taca veio quebrada, tentei ver a substituição e o produto náo está mais disponível e pronto. Nao quero ficar sem 5 tacas, so quero receber uma pela quebrada.",test
+258,52b828f13e08788433adad4a7d135779,2018-06-04 11:52:09,Entrega atrasada Estou aguardando a entrega que já esta atrasada,test
+259,063f19fae1eadbb92dc30d00b7cc870c,2018-08-18 00:44:56,"Produto veio sem peça Produto veio sem peça importante para prender o pendente no teto. Tive que me ""virar"" pra conseguir uma peça similar que não é a mesma apresentada na foto do anúncio. Considero Propaganda Enganosa.",test
+260,42326771e9fef8586133e2e6102f87ca,2018-07-31 17:57:40,"nao recomento no site o produto ta de uma forma e quando me enviaram enviaram na cor errada, sendo que nao tinha opções de cores, e no anuncio o produto era branco",test
+261,ea9b4bd2f02654a60504474278dc2325,2018-08-25 15:44:04,Produto não corresponde Comprei uma garrafa que era pra ser térmica e de térmica não tem nada,test
+262,ebb064563b938e019b2627b762ab42ce,2018-08-22 21:18:42,super recomendado O PRODUTO CHEGOU CERTO SÓ QUE NÃO CONSEGUI ACERTAR A HORA DESSE PRODUTO ACHO EU QUE FIZ UMA COMPRA INDEVIDA!! O BOM SERIA UM MANUAL PORTUGUES,test
+263,414b227d34e12d2c95093f0bdb4c44bd,2018-06-06 18:20:46,Não chegou uma das minhas mercadorias e estar contando no site que chegou só que não chegou,test
+264,68354b9bbb79df0863b0138440c9e1b1,2018-07-04 13:11:19,Produto errado Veio outro produto,test
+265,996763a377a7e96ea28f02058d1e1883,2018-08-24 01:03:34,"Quero o dinheiro de volta Só chegou uma licença com o selo da Microsoft e a outra veio impressa na nota fiscal, o que achei muito estranho. Além disso a licença não funciona.",test
+266,a4bc1696d87f667da1b782b7707358ad,2018-08-15 11:03:59,Muito bom o acessório a luva.,test
+267,651f02528e2e297f3d28dca2f4c09a51,2018-08-09 09:07:22,"Poderia ser melhor Quanto ao produto, nada a reclamar, mas a targaryen que entrega demorou bastante em seu procedimento de separação e entrega do produto, comprei outro produto junto de outra empresa e chegou bem antes!",test
+268,2ff28727dd7a3cbb51cf9b8053a7103a,2018-07-11 10:34:53,"Excelente serviço! Chegou antes do prazo, muito bem embalado em perfeita condições.",test
+269,82ea82026e50c602a0a88e158b8fa8d4,2018-06-18 11:34:43,muito bom. entrega feita antes da data prevista.,test
+270,31b39339d93a6949e2f2addf798d8904,2018-08-02 11:16:57,"Perfeito! Produto de ótima qualidade, bem embalado e entregue antes do prazo",test
+271,1aef7a15aff34d2305b0e6994acd680b,2018-07-03 10:18:21,"Cor do produto errada Muita falta de atenção, pedi as toalhas pretas e vieram brancas.",test
+272,27bb59120b021cf6ebad6ea92f289d53,2018-07-31 20:48:34,"Tudo ótimo, porém entrega demorada",test
+273,d793a2f7a07ce993cbdd2d6ffac8972e,2018-07-27 00:52:35,"O produto não corresponde com o original, a composição é diferente, mais usando o mesmo nome na embalagem, por esse motivo vou fazer a devolução do mesmo",test
+274,9797613eed6fac4314c4d5c9132c7ff4,2018-06-21 23:07:46,Tenho algumas dúvidas Pois essa compra chegou no tempo certo. Mas existe uma bem mais velha que ainda não chegou. Por isso ainda não posso avaliar muito bem.,test
+275,46da9ca70ba869541332f73b43acad1e,2018-06-03 19:55:55,"Produto com defeito Produto com boa qualidade, mas no encaixe dos botões de volume não encaixou os botões, tive que cortar os encaixes.",test
+276,788bfedba1f3c6d71e9572fbf8dc033e,2018-06-26 21:10:34,Ecelente Ótimo muito bom gostei da atenção e do produto também,test
+277,68ebdf4ab83f4db8218e13350dca6bcd,2018-06-29 00:19:04,Produto bom Esperava que fosse maior! Mas é muito bonito. Recomendo.,test
+278,a69bb719ee2c8b4a25bf1a1a5f3ae686,2018-06-16 13:24:54,Super recomendo. Recebi o produto antes do preso .,test
+279,688777dd259c99e7554f3901ff653a54,2018-07-11 20:47:47,"Produto Falso Tintas falsas, embalagens deslavadas... estou correndo atras do prejuízo!!",test
+280,7f579a347e00ac4d36c143a5969e5189,2018-08-06 03:34:03,Tudo de ótima qualidade Adorei os produtos. Teve coisas entregues até antes da data prevista.,test
+281,21ac7b9aaf4cb4e41aa7ed2722a0c2ab,2018-06-08 14:43:50,"Não recebi o produto Comprei um plafon com cristal e dois pendentes, consta no e-mail que me encaminharam que foi entregue, mas os pendentes não recebi, somente o plafon.",test
+282,a9dfd8a8ec4fa0a848fb61986bdc153f,2018-08-31 01:46:29,"Nao foi entregue Quero saber o que fazer, pois meu produto nao foi entregue .",test
+283,0cf8068e7b7318f0e518be23c903b9f2,2018-08-15 14:13:55,N foi entregue ainda Demora de entrega,test
+284,34c378834dba3fa2b4e91a9aea8d1d70,2018-06-08 00:24:26,"super recomendo-10 Sei, que não foi entregue no prazo por causa da greve dos caminhoneiros.Obrigada.",test
+285,03310aa823a66056268a3bab36e827fb,2018-08-06 00:09:52,"Produto errado Entrega do produto diferente do solicitado
+Aguardo orientação para a troca",test
+286,0499c7fe87611ea8ba76fc6ddceaad0e,2018-08-15 12:19:25,"Péssimo! Produto errado Demorou para chegar e não veio o produto que comprei. Produto mau embalado, Produto errado e NF dentro do produto em nome de outra pessoa. Péssimo! Quero meu dinheiro de volta!",test
+287,291036f4304c5fb0dc3965044f4a4605,2018-08-23 21:15:24,"Adorei Tudo certo, bem embalado, chapéu lindo!",test
+288,1ad01a793bf3c9b8c126414f162a6a0d,2018-08-11 01:30:02,Otimo Compra prática e eficiente,test
+289,1d368a43ab595c909b1be8fa55d9fe9e,2018-07-07 15:02:13,produto errado Eu comprei um relógio e me mandaram outro,test
+290,242145b8067ab8aaa40c2da8d98b929d,2018-08-05 01:26:53,Não vem com instruções O canguru deveria vir com instruções de como utilizar as outras posições.,test
+291,9fe72f719dc088c3eaed6fda02b077c9,2018-08-12 13:08:10,"Cor errada Comprei o produto na cor laranja, foi enviado na cor vermelha, ate desanimei de devolver, o processo de troca sei que ia demorar, esse parceiro targaryen deveria ter avisado que a cor estava em falta",test
+292,f00c74caaa25430b1fa361c158e8996a,2018-06-11 15:06:39,Ainda não tenho opinião sobre a loja. Como posso dizer se recomendo se não recebi o produto? Sei do problema da greve que tivemos e deve ter afetado essa entrega não chegar no prazo. No aguardo.,test
+293,a610609ae68611c8fdb97f1002636127,2018-06-09 11:12:14,"Infelizmente o produto veio com defeito, a mídia esta corrompida....Perdi a troca pois inutilizei a embalagem sem antes testar, o que me deixa incapacitado de trocar...",test
+294,9c37d94303e95d233a4608dabc34f802,2018-07-03 02:35:59,Produto diferente da foto Produto diferente da foto.,test
+295,c952071f38138a067c714cf653f34aa6,2018-08-04 11:59:23,O dia da entrega estava agendado 03/08 porém não recebi,test
+296,7f12656efc70e6657b398d760df1f8d0,2018-08-03 20:20:13,"Os quadros vieram com um pequeno defeito,por isso não fiquei totalmente satisfeita!!!!",test
+297,004b62108b876867938746ad3154167f,2018-07-13 22:14:40,Muito bom fornecedor Chegou corretamente e antes do prazo!,test
+298,6f535066d76606a03524581e88087ce1,2018-08-22 11:07:42,Excelente Recebi com uma rapidez incrível. Antes do prazo limite.,test
+299,cae550bd1bf7bfba357a10319a0fb4be,2018-08-03 12:46:14,"Nunca recebi o produto Bom dia,
+
+Ainda hoje aguardando a encomenda. Como posso avaliar? Ruim?",test
+300,9f1887ee4f71cd4db972aeac47ca54f7,2018-08-18 10:57:42,Atraso na entrega Ainda não recebi o produto é já se passou o prazo solicitado.,test
