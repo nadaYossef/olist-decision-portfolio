@@ -1,0 +1,29 @@
+{
+  "raw_orders": 99441,
+  "raw_items": 112650,
+  "raw_payment_rows": 103886,
+  "raw_unique_people": 96096,
+  "raw_score_no_text": 56133,
+  "raw_no_linked_score": 768,
+  "scope_orders": 99092,
+  "scope_merchandise_brl": 13541712.78,
+  "eligible_delivered": 96203,
+  "average_actual_days": 12.538460850026429,
+  "p90_actual_days": 23.06388194444445,
+  "late_n": 96203,
+  "late_count": 6531,
+  "late_days": 69337,
+  "two_item_two_payment_order": "03ecec245220b63fd7f68c1737ba99ba",
+  "two_by_two_examples": 188,
+  "status_counts": {
+    "delivered": 96211,
+    "invoiced": 296,
+    "shipped": 1097,
+    "processing": 299,
+    "unavailable": 602,
+    "canceled": 580,
+    "created": 5,
+    "approved": 2
+  },
+  "verified": "Distinct fact orders, item fact rows, time cohort counts, full state denominators and numerators and excess days, single-seller lane totals, and known inflated-join example"
+}

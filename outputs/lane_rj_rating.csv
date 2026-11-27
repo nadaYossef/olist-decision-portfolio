@@ -1,0 +1,5 @@
+delivery_group,orders,rated_orders,low_rating_orders,low_rating_rate
+On time,6884,6821,728,0.10672921858964961
+"Undelivered, other status",231,220,175,0.7954545454545454
+Canceled or unavailable,34,31,28,0.9032258064516129
+Late,1147,1121,838,0.7475468331846565

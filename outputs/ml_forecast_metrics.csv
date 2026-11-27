@@ -1,0 +1,5 @@
+series,method,mae,n,origins,first_date,last_date,converged_fits
+merchandise_brl,same_weekday,7508.408888888888,63,9,2018-06-25,2018-08-26,9
+merchandise_brl,holt_winters,6252.918535112634,63,9,2018-06-25,2018-08-26,9
+orders,same_weekday,56.98412698412698,63,9,2018-06-25,2018-08-26,9
+orders,holt_winters,46.571465214513395,63,9,2018-06-25,2018-08-26,9

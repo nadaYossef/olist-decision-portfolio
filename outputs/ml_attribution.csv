@@ -1,0 +1,17 @@
+cohort,definition,attribution,orders,n,share
+All low-rated,Recorded late or text cue,Delivery signal,5513,14364,0.383806739069897
+All low-rated,Recorded late or text cue,Product signal,987,14364,0.06871345029239766
+All low-rated,Recorded late or text cue,Both signals,88,14364,0.006126427179058758
+All low-rated,Recorded late or text cue,Unknown,7776,14364,0.5413533834586466
+All low-rated,Text cues only,Delivery signal,3193,14364,0.22229184071289335
+All low-rated,Text cues only,Product signal,1020,14364,0.07101086048454469
+All low-rated,Text cues only,Both signals,55,14364,0.0038290169869117235
+All low-rated,Text cues only,Unknown,10096,14364,0.7028682818156502
+Written low-rated,Recorded late or text cue,Delivery signal,4309,10825,0.39806004618937646
+Written low-rated,Recorded late or text cue,Product signal,987,10825,0.09117782909930716
+Written low-rated,Recorded late or text cue,Both signals,88,10825,0.00812933025404157
+Written low-rated,Recorded late or text cue,Unknown,5441,10825,0.5026327944572748
+Written low-rated,Text cues only,Delivery signal,3193,10825,0.29496535796766743
+Written low-rated,Text cues only,Product signal,1020,10825,0.09422632794457275
+Written low-rated,Text cues only,Both signals,55,10825,0.005080831408775982
+Written low-rated,Text cues only,Unknown,6557,10825,0.6057274826789838

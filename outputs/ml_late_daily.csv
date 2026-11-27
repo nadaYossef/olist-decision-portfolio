@@ -1,0 +1,461 @@
+purchase_date,alerts,true_late,unresolved_alerts,model
+2018-06-01,50,0,0,FIFO
+2018-06-02,50,0,1,FIFO
+2018-06-03,50,0,2,FIFO
+2018-06-04,50,0,0,FIFO
+2018-06-05,50,1,0,FIFO
+2018-06-06,50,1,0,FIFO
+2018-06-07,50,0,0,FIFO
+2018-06-08,50,1,0,FIFO
+2018-06-09,50,1,0,FIFO
+2018-06-10,50,2,2,FIFO
+2018-06-11,50,1,0,FIFO
+2018-06-12,50,0,0,FIFO
+2018-06-13,50,2,1,FIFO
+2018-06-14,50,0,1,FIFO
+2018-06-15,50,0,0,FIFO
+2018-06-16,50,1,0,FIFO
+2018-06-17,50,1,1,FIFO
+2018-06-18,50,0,0,FIFO
+2018-06-19,50,1,0,FIFO
+2018-06-20,50,0,1,FIFO
+2018-06-21,50,1,1,FIFO
+2018-06-22,50,0,0,FIFO
+2018-06-23,50,0,0,FIFO
+2018-06-24,50,2,0,FIFO
+2018-06-25,50,0,1,FIFO
+2018-06-26,50,0,0,FIFO
+2018-06-27,50,1,0,FIFO
+2018-06-28,50,2,0,FIFO
+2018-06-29,50,1,1,FIFO
+2018-06-30,50,0,0,FIFO
+2018-07-01,50,0,0,FIFO
+2018-07-02,50,0,0,FIFO
+2018-07-03,50,2,0,FIFO
+2018-07-04,50,1,2,FIFO
+2018-07-05,50,1,0,FIFO
+2018-07-06,50,2,0,FIFO
+2018-07-07,50,0,0,FIFO
+2018-07-08,50,1,1,FIFO
+2018-07-09,50,3,1,FIFO
+2018-07-10,50,3,3,FIFO
+2018-07-11,50,3,2,FIFO
+2018-07-12,50,2,6,FIFO
+2018-07-13,50,0,1,FIFO
+2018-07-14,50,1,3,FIFO
+2018-07-15,50,4,1,FIFO
+2018-07-16,50,2,2,FIFO
+2018-07-17,50,2,1,FIFO
+2018-07-18,50,0,3,FIFO
+2018-07-19,50,2,3,FIFO
+2018-07-20,50,1,0,FIFO
+2018-07-21,50,1,0,FIFO
+2018-07-22,50,1,0,FIFO
+2018-07-23,50,3,3,FIFO
+2018-07-24,50,1,4,FIFO
+2018-07-25,50,3,1,FIFO
+2018-07-26,50,2,0,FIFO
+2018-07-27,50,0,1,FIFO
+2018-07-28,50,1,0,FIFO
+2018-07-29,50,2,2,FIFO
+2018-07-30,50,4,1,FIFO
+2018-07-31,50,1,2,FIFO
+2018-08-01,50,3,2,FIFO
+2018-08-02,50,4,1,FIFO
+2018-08-03,50,5,0,FIFO
+2018-08-04,50,3,1,FIFO
+2018-08-05,50,5,2,FIFO
+2018-08-06,50,3,0,FIFO
+2018-08-07,50,9,1,FIFO
+2018-08-08,50,3,0,FIFO
+2018-08-09,50,1,3,FIFO
+2018-08-10,50,3,1,FIFO
+2018-08-11,50,0,1,FIFO
+2018-08-12,50,1,3,FIFO
+2018-08-13,50,0,1,FIFO
+2018-08-14,50,4,1,FIFO
+2018-08-15,50,5,1,FIFO
+2018-08-16,50,2,0,FIFO
+2018-08-17,50,0,2,FIFO
+2018-08-18,50,1,2,FIFO
+2018-08-19,50,0,0,FIFO
+2018-08-20,50,5,1,FIFO
+2018-08-21,50,3,1,FIFO
+2018-08-22,50,0,1,FIFO
+2018-08-23,50,0,0,FIFO
+2018-08-24,50,1,1,FIFO
+2018-08-25,50,0,0,FIFO
+2018-08-26,50,0,0,FIFO
+2018-08-27,50,0,0,FIFO
+2018-08-28,44,0,5,FIFO
+2018-08-29,14,0,3,FIFO
+2018-08-30,4,0,4,FIFO
+2018-08-31,1,0,1,FIFO
+2018-06-01,50,0,0,Checkout baseline
+2018-06-02,50,0,0,Checkout baseline
+2018-06-03,50,0,1,Checkout baseline
+2018-06-04,50,0,1,Checkout baseline
+2018-06-05,50,1,1,Checkout baseline
+2018-06-06,50,1,0,Checkout baseline
+2018-06-07,50,0,0,Checkout baseline
+2018-06-08,50,2,2,Checkout baseline
+2018-06-09,50,1,1,Checkout baseline
+2018-06-10,50,1,1,Checkout baseline
+2018-06-11,50,3,0,Checkout baseline
+2018-06-12,50,3,1,Checkout baseline
+2018-06-13,50,1,2,Checkout baseline
+2018-06-14,50,0,0,Checkout baseline
+2018-06-15,50,0,3,Checkout baseline
+2018-06-16,50,0,0,Checkout baseline
+2018-06-17,50,0,0,Checkout baseline
+2018-06-18,50,1,0,Checkout baseline
+2018-06-19,50,1,0,Checkout baseline
+2018-06-20,50,0,0,Checkout baseline
+2018-06-21,50,0,1,Checkout baseline
+2018-06-22,50,0,0,Checkout baseline
+2018-06-23,50,0,0,Checkout baseline
+2018-06-24,50,1,0,Checkout baseline
+2018-06-25,50,1,0,Checkout baseline
+2018-06-26,50,0,0,Checkout baseline
+2018-06-27,50,0,1,Checkout baseline
+2018-06-28,50,1,1,Checkout baseline
+2018-06-29,50,0,1,Checkout baseline
+2018-06-30,50,0,0,Checkout baseline
+2018-07-01,50,0,3,Checkout baseline
+2018-07-02,50,1,0,Checkout baseline
+2018-07-03,50,2,0,Checkout baseline
+2018-07-04,50,0,0,Checkout baseline
+2018-07-05,50,2,0,Checkout baseline
+2018-07-06,50,1,1,Checkout baseline
+2018-07-07,50,0,2,Checkout baseline
+2018-07-08,50,2,2,Checkout baseline
+2018-07-09,50,2,0,Checkout baseline
+2018-07-10,50,1,1,Checkout baseline
+2018-07-11,50,5,2,Checkout baseline
+2018-07-12,50,6,1,Checkout baseline
+2018-07-13,50,2,1,Checkout baseline
+2018-07-14,50,3,2,Checkout baseline
+2018-07-15,50,4,2,Checkout baseline
+2018-07-16,50,4,3,Checkout baseline
+2018-07-17,50,4,1,Checkout baseline
+2018-07-18,50,1,2,Checkout baseline
+2018-07-19,50,0,0,Checkout baseline
+2018-07-20,50,3,0,Checkout baseline
+2018-07-21,50,1,0,Checkout baseline
+2018-07-22,50,1,0,Checkout baseline
+2018-07-23,50,7,1,Checkout baseline
+2018-07-24,50,2,1,Checkout baseline
+2018-07-25,50,0,0,Checkout baseline
+2018-07-26,50,1,0,Checkout baseline
+2018-07-27,50,3,0,Checkout baseline
+2018-07-28,50,1,2,Checkout baseline
+2018-07-29,50,1,2,Checkout baseline
+2018-07-30,50,6,1,Checkout baseline
+2018-07-31,50,6,4,Checkout baseline
+2018-08-01,50,5,4,Checkout baseline
+2018-08-02,50,13,3,Checkout baseline
+2018-08-03,50,15,1,Checkout baseline
+2018-08-04,50,11,6,Checkout baseline
+2018-08-05,50,13,3,Checkout baseline
+2018-08-06,50,7,0,Checkout baseline
+2018-08-07,50,20,4,Checkout baseline
+2018-08-08,50,4,0,Checkout baseline
+2018-08-09,50,7,2,Checkout baseline
+2018-08-10,50,6,2,Checkout baseline
+2018-08-11,50,1,1,Checkout baseline
+2018-08-12,50,4,2,Checkout baseline
+2018-08-13,50,5,2,Checkout baseline
+2018-08-14,50,6,1,Checkout baseline
+2018-08-15,50,6,0,Checkout baseline
+2018-08-16,50,7,1,Checkout baseline
+2018-08-17,50,4,2,Checkout baseline
+2018-08-18,50,3,0,Checkout baseline
+2018-08-19,50,3,0,Checkout baseline
+2018-08-20,50,7,1,Checkout baseline
+2018-08-21,50,7,2,Checkout baseline
+2018-08-22,50,2,1,Checkout baseline
+2018-08-23,50,1,0,Checkout baseline
+2018-08-24,50,2,3,Checkout baseline
+2018-08-25,50,0,0,Checkout baseline
+2018-08-26,50,0,0,Checkout baseline
+2018-08-27,50,0,0,Checkout baseline
+2018-08-28,44,0,5,Checkout baseline
+2018-08-29,14,0,3,Checkout baseline
+2018-08-30,4,0,4,Checkout baseline
+2018-08-31,1,0,1,Checkout baseline
+2018-06-01,50,0,0,+ distance
+2018-06-02,50,0,0,+ distance
+2018-06-03,50,0,2,+ distance
+2018-06-04,50,0,1,+ distance
+2018-06-05,50,0,3,+ distance
+2018-06-06,50,2,0,+ distance
+2018-06-07,50,0,0,+ distance
+2018-06-08,50,2,0,+ distance
+2018-06-09,50,1,1,+ distance
+2018-06-10,50,1,0,+ distance
+2018-06-11,50,7,0,+ distance
+2018-06-12,50,4,1,+ distance
+2018-06-13,50,2,2,+ distance
+2018-06-14,50,0,0,+ distance
+2018-06-15,50,1,1,+ distance
+2018-06-16,50,0,1,+ distance
+2018-06-17,50,1,0,+ distance
+2018-06-18,50,2,1,+ distance
+2018-06-19,50,1,1,+ distance
+2018-06-20,50,0,0,+ distance
+2018-06-21,50,1,1,+ distance
+2018-06-22,50,1,0,+ distance
+2018-06-23,50,1,1,+ distance
+2018-06-24,50,1,0,+ distance
+2018-06-25,50,2,1,+ distance
+2018-06-26,50,0,2,+ distance
+2018-06-27,50,0,1,+ distance
+2018-06-28,50,1,1,+ distance
+2018-06-29,50,1,0,+ distance
+2018-06-30,50,0,1,+ distance
+2018-07-01,50,0,2,+ distance
+2018-07-02,50,1,0,+ distance
+2018-07-03,50,2,0,+ distance
+2018-07-04,50,2,1,+ distance
+2018-07-05,50,1,0,+ distance
+2018-07-06,50,1,1,+ distance
+2018-07-07,50,0,2,+ distance
+2018-07-08,50,2,2,+ distance
+2018-07-09,50,1,0,+ distance
+2018-07-10,50,1,1,+ distance
+2018-07-11,50,6,2,+ distance
+2018-07-12,50,5,3,+ distance
+2018-07-13,50,2,0,+ distance
+2018-07-14,50,6,2,+ distance
+2018-07-15,50,4,3,+ distance
+2018-07-16,50,5,2,+ distance
+2018-07-17,50,8,0,+ distance
+2018-07-18,50,3,0,+ distance
+2018-07-19,50,1,0,+ distance
+2018-07-20,50,4,0,+ distance
+2018-07-21,50,1,1,+ distance
+2018-07-22,50,1,1,+ distance
+2018-07-23,50,6,1,+ distance
+2018-07-24,50,1,2,+ distance
+2018-07-25,50,2,1,+ distance
+2018-07-26,50,2,1,+ distance
+2018-07-27,50,3,0,+ distance
+2018-07-28,50,1,0,+ distance
+2018-07-29,50,4,2,+ distance
+2018-07-30,50,11,1,+ distance
+2018-07-31,50,5,0,+ distance
+2018-08-01,50,6,2,+ distance
+2018-08-02,50,8,2,+ distance
+2018-08-03,50,4,1,+ distance
+2018-08-04,50,2,5,+ distance
+2018-08-05,50,3,2,+ distance
+2018-08-06,50,8,0,+ distance
+2018-08-07,50,4,2,+ distance
+2018-08-08,50,5,0,+ distance
+2018-08-09,50,5,0,+ distance
+2018-08-10,50,2,1,+ distance
+2018-08-11,50,0,1,+ distance
+2018-08-12,50,0,3,+ distance
+2018-08-13,50,1,1,+ distance
+2018-08-14,50,3,1,+ distance
+2018-08-15,50,5,1,+ distance
+2018-08-16,50,1,1,+ distance
+2018-08-17,50,0,1,+ distance
+2018-08-18,50,1,0,+ distance
+2018-08-19,50,1,0,+ distance
+2018-08-20,50,1,1,+ distance
+2018-08-21,50,4,0,+ distance
+2018-08-22,50,1,1,+ distance
+2018-08-23,50,1,0,+ distance
+2018-08-24,50,1,3,+ distance
+2018-08-25,50,0,0,+ distance
+2018-08-26,50,0,0,+ distance
+2018-08-27,50,0,0,+ distance
+2018-08-28,44,0,5,+ distance
+2018-08-29,14,0,3,+ distance
+2018-08-30,4,0,4,+ distance
+2018-08-31,1,0,1,+ distance
+2018-06-01,50,0,0,+ seller history
+2018-06-02,50,0,0,+ seller history
+2018-06-03,50,0,1,+ seller history
+2018-06-04,50,0,0,+ seller history
+2018-06-05,50,0,2,+ seller history
+2018-06-06,50,3,0,+ seller history
+2018-06-07,50,0,0,+ seller history
+2018-06-08,50,2,0,+ seller history
+2018-06-09,50,1,2,+ seller history
+2018-06-10,50,1,0,+ seller history
+2018-06-11,50,7,0,+ seller history
+2018-06-12,50,3,1,+ seller history
+2018-06-13,50,1,2,+ seller history
+2018-06-14,50,0,0,+ seller history
+2018-06-15,50,1,1,+ seller history
+2018-06-16,50,1,1,+ seller history
+2018-06-17,50,1,0,+ seller history
+2018-06-18,50,2,1,+ seller history
+2018-06-19,50,2,1,+ seller history
+2018-06-20,50,0,0,+ seller history
+2018-06-21,50,2,1,+ seller history
+2018-06-22,50,0,0,+ seller history
+2018-06-23,50,1,1,+ seller history
+2018-06-24,50,2,0,+ seller history
+2018-06-25,50,2,1,+ seller history
+2018-06-26,50,0,2,+ seller history
+2018-06-27,50,1,1,+ seller history
+2018-06-28,50,1,1,+ seller history
+2018-06-29,50,1,0,+ seller history
+2018-06-30,50,0,1,+ seller history
+2018-07-01,50,0,3,+ seller history
+2018-07-02,50,1,0,+ seller history
+2018-07-03,50,2,0,+ seller history
+2018-07-04,50,2,0,+ seller history
+2018-07-05,50,2,0,+ seller history
+2018-07-06,50,1,1,+ seller history
+2018-07-07,50,0,2,+ seller history
+2018-07-08,50,1,2,+ seller history
+2018-07-09,50,1,0,+ seller history
+2018-07-10,50,1,1,+ seller history
+2018-07-11,50,7,3,+ seller history
+2018-07-12,50,5,4,+ seller history
+2018-07-13,50,2,0,+ seller history
+2018-07-14,50,6,1,+ seller history
+2018-07-15,50,3,2,+ seller history
+2018-07-16,50,6,1,+ seller history
+2018-07-17,50,8,0,+ seller history
+2018-07-18,50,3,0,+ seller history
+2018-07-19,50,1,0,+ seller history
+2018-07-20,50,3,0,+ seller history
+2018-07-21,50,2,2,+ seller history
+2018-07-22,50,1,1,+ seller history
+2018-07-23,50,6,1,+ seller history
+2018-07-24,50,2,2,+ seller history
+2018-07-25,50,1,0,+ seller history
+2018-07-26,50,2,1,+ seller history
+2018-07-27,50,3,0,+ seller history
+2018-07-28,50,1,0,+ seller history
+2018-07-29,50,3,3,+ seller history
+2018-07-30,50,7,1,+ seller history
+2018-07-31,50,3,0,+ seller history
+2018-08-01,50,6,2,+ seller history
+2018-08-02,50,6,1,+ seller history
+2018-08-03,50,6,1,+ seller history
+2018-08-04,50,3,4,+ seller history
+2018-08-05,50,3,1,+ seller history
+2018-08-06,50,8,0,+ seller history
+2018-08-07,50,4,1,+ seller history
+2018-08-08,50,2,0,+ seller history
+2018-08-09,50,7,0,+ seller history
+2018-08-10,50,1,1,+ seller history
+2018-08-11,50,1,1,+ seller history
+2018-08-12,50,1,2,+ seller history
+2018-08-13,50,3,2,+ seller history
+2018-08-14,50,3,0,+ seller history
+2018-08-15,50,2,1,+ seller history
+2018-08-16,50,0,1,+ seller history
+2018-08-17,50,0,0,+ seller history
+2018-08-18,50,1,0,+ seller history
+2018-08-19,50,2,0,+ seller history
+2018-08-20,50,0,1,+ seller history
+2018-08-21,50,3,0,+ seller history
+2018-08-22,50,1,1,+ seller history
+2018-08-23,50,1,0,+ seller history
+2018-08-24,50,2,3,+ seller history
+2018-08-25,50,0,0,+ seller history
+2018-08-26,50,0,0,+ seller history
+2018-08-27,50,0,1,+ seller history
+2018-08-28,44,0,5,+ seller history
+2018-08-29,14,0,3,+ seller history
+2018-08-30,4,0,4,+ seller history
+2018-08-31,1,0,1,+ seller history
+2018-06-01,50,0,0,+ holiday
+2018-06-02,50,0,0,+ holiday
+2018-06-03,50,0,1,+ holiday
+2018-06-04,50,0,0,+ holiday
+2018-06-05,50,0,2,+ holiday
+2018-06-06,50,3,0,+ holiday
+2018-06-07,50,0,0,+ holiday
+2018-06-08,50,2,0,+ holiday
+2018-06-09,50,1,2,+ holiday
+2018-06-10,50,1,0,+ holiday
+2018-06-11,50,7,0,+ holiday
+2018-06-12,50,3,1,+ holiday
+2018-06-13,50,2,0,+ holiday
+2018-06-14,50,0,0,+ holiday
+2018-06-15,50,1,0,+ holiday
+2018-06-16,50,0,2,+ holiday
+2018-06-17,50,1,0,+ holiday
+2018-06-18,50,2,1,+ holiday
+2018-06-19,50,2,1,+ holiday
+2018-06-20,50,0,1,+ holiday
+2018-06-21,50,2,1,+ holiday
+2018-06-22,50,0,1,+ holiday
+2018-06-23,50,1,2,+ holiday
+2018-06-24,50,2,0,+ holiday
+2018-06-25,50,2,0,+ holiday
+2018-06-26,50,0,2,+ holiday
+2018-06-27,50,2,0,+ holiday
+2018-06-28,50,1,0,+ holiday
+2018-06-29,50,1,0,+ holiday
+2018-06-30,50,0,1,+ holiday
+2018-07-01,50,0,0,+ holiday
+2018-07-02,50,0,1,+ holiday
+2018-07-03,50,2,0,+ holiday
+2018-07-04,50,2,1,+ holiday
+2018-07-05,50,1,0,+ holiday
+2018-07-06,50,1,1,+ holiday
+2018-07-07,50,0,1,+ holiday
+2018-07-08,50,1,0,+ holiday
+2018-07-09,50,1,0,+ holiday
+2018-07-10,50,1,2,+ holiday
+2018-07-11,50,5,3,+ holiday
+2018-07-12,50,6,2,+ holiday
+2018-07-13,50,2,0,+ holiday
+2018-07-14,50,7,2,+ holiday
+2018-07-15,50,5,2,+ holiday
+2018-07-16,50,8,2,+ holiday
+2018-07-17,50,8,1,+ holiday
+2018-07-18,50,3,0,+ holiday
+2018-07-19,50,1,0,+ holiday
+2018-07-20,50,2,0,+ holiday
+2018-07-21,50,2,3,+ holiday
+2018-07-22,50,1,1,+ holiday
+2018-07-23,50,7,1,+ holiday
+2018-07-24,50,2,1,+ holiday
+2018-07-25,50,1,0,+ holiday
+2018-07-26,50,2,0,+ holiday
+2018-07-27,50,3,0,+ holiday
+2018-07-28,50,1,1,+ holiday
+2018-07-29,50,3,4,+ holiday
+2018-07-30,50,6,2,+ holiday
+2018-07-31,50,2,2,+ holiday
+2018-08-01,50,4,3,+ holiday
+2018-08-02,50,5,4,+ holiday
+2018-08-03,50,3,1,+ holiday
+2018-08-04,50,3,2,+ holiday
+2018-08-05,50,2,0,+ holiday
+2018-08-06,50,2,0,+ holiday
+2018-08-07,50,1,0,+ holiday
+2018-08-08,50,4,1,+ holiday
+2018-08-09,50,2,2,+ holiday
+2018-08-10,50,2,1,+ holiday
+2018-08-11,50,1,0,+ holiday
+2018-08-12,50,2,0,+ holiday
+2018-08-13,50,2,4,+ holiday
+2018-08-14,50,4,0,+ holiday
+2018-08-15,50,1,1,+ holiday
+2018-08-16,50,1,0,+ holiday
+2018-08-17,50,0,1,+ holiday
+2018-08-18,50,0,1,+ holiday
+2018-08-19,50,0,0,+ holiday
+2018-08-20,50,0,0,+ holiday
+2018-08-21,50,0,1,+ holiday
+2018-08-22,50,1,1,+ holiday
+2018-08-23,50,1,1,+ holiday
+2018-08-24,50,2,3,+ holiday
+2018-08-25,50,0,0,+ holiday
+2018-08-26,50,0,0,+ holiday
+2018-08-27,50,0,1,+ holiday
+2018-08-28,44,0,5,+ holiday
+2018-08-29,14,0,3,+ holiday
+2018-08-30,4,0,4,+ holiday
+2018-08-31,1,0,1,+ holiday

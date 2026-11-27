@@ -1,0 +1,661 @@
+{
+  "ml_nlp_metrics": [
+    {
+      "model": "Keywords",
+      "theme": "late_delivery",
+      "precision": 0.8461538462,
+      "recall": 0.5789473684,
+      "f1": 0.6875,
+      "positives": 19,
+      "test_n": 100,
+      "predicted_n": 13,
+      "true_positive": 11
+    },
+    {
+      "model": "Keywords",
+      "theme": "never_arrived",
+      "precision": 0.6470588235,
+      "recall": 0.7333333333,
+      "f1": 0.6875,
+      "positives": 15,
+      "test_n": 100,
+      "predicted_n": 17,
+      "true_positive": 11
+    },
+    {
+      "model": "Keywords",
+      "theme": "wrong_item",
+      "precision": 0.9166666667,
+      "recall": 0.7857142857,
+      "f1": 0.8461538462,
+      "positives": 14,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 11
+    },
+    {
+      "model": "Keywords",
+      "theme": "defective",
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677419355,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 15,
+      "true_positive": 15
+    },
+    {
+      "model": "Keywords",
+      "theme": "description_mismatch",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 12
+    },
+    {
+      "model": "Keywords",
+      "theme": "praise",
+      "precision": 0.9375,
+      "recall": 0.8333333333,
+      "f1": 0.8823529412,
+      "positives": 36,
+      "test_n": 100,
+      "predicted_n": 32,
+      "true_positive": 30
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "late_delivery",
+      "precision": 1.0,
+      "recall": 0.5789473684,
+      "f1": 0.7333333333,
+      "positives": 19,
+      "test_n": 100,
+      "predicted_n": 11,
+      "true_positive": 11
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "never_arrived",
+      "precision": 0.75,
+      "recall": 0.8,
+      "f1": 0.7741935484,
+      "positives": 15,
+      "test_n": 100,
+      "predicted_n": 16,
+      "true_positive": 12
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "wrong_item",
+      "precision": 0.8333333333,
+      "recall": 0.7142857143,
+      "f1": 0.7692307692,
+      "positives": 14,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 10
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "defective",
+      "precision": 0.8181818182,
+      "recall": 0.5625,
+      "f1": 0.6666666667,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 11,
+      "true_positive": 9
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "description_mismatch",
+      "precision": 0.9230769231,
+      "recall": 0.75,
+      "f1": 0.8275862069,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 13,
+      "true_positive": 12
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "praise",
+      "precision": 0.84375,
+      "recall": 0.75,
+      "f1": 0.7941176471,
+      "positives": 36,
+      "test_n": 100,
+      "predicted_n": 32,
+      "true_positive": 27
+    }
+  ],
+  "ml_attribution": [
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Delivery signal",
+      "orders": 5513,
+      "n": 14364,
+      "share": 0.3838067391
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Product signal",
+      "orders": 987,
+      "n": 14364,
+      "share": 0.0687134503
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Both signals",
+      "orders": 88,
+      "n": 14364,
+      "share": 0.0061264272
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Unknown",
+      "orders": 7776,
+      "n": 14364,
+      "share": 0.5413533835
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Delivery signal",
+      "orders": 3193,
+      "n": 14364,
+      "share": 0.2222918407
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Product signal",
+      "orders": 1020,
+      "n": 14364,
+      "share": 0.0710108605
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Both signals",
+      "orders": 55,
+      "n": 14364,
+      "share": 0.003829017
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Unknown",
+      "orders": 10096,
+      "n": 14364,
+      "share": 0.7028682818
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Delivery signal",
+      "orders": 4309,
+      "n": 10825,
+      "share": 0.3980600462
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Product signal",
+      "orders": 987,
+      "n": 10825,
+      "share": 0.0911778291
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Both signals",
+      "orders": 88,
+      "n": 10825,
+      "share": 0.0081293303
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Unknown",
+      "orders": 5441,
+      "n": 10825,
+      "share": 0.5026327945
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Text cues only",
+      "attribution": "Delivery signal",
+      "orders": 3193,
+      "n": 10825,
+      "share": 0.294965358
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Text cues only",
+      "attribution": "Product signal",
+      "orders": 1020,
+      "n": 10825,
+      "share": 0.0942263279
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Text cues only",
+      "attribution": "Both signals",
+      "orders": 55,
+      "n": 10825,
+      "share": 0.0050808314
+    },
+    {
+      "cohort": "Written low-rated",
+      "definition": "Text cues only",
+      "attribution": "Unknown",
+      "orders": 6557,
+      "n": 10825,
+      "share": 0.6057274827
+    }
+  ],
+  "ml_themes": [
+    {
+      "cohort": "All written",
+      "theme": "late_delivery",
+      "orders": 688,
+      "n": 42247,
+      "rate": 0.01628518
+    },
+    {
+      "cohort": "All written",
+      "theme": "never_arrived",
+      "orders": 3440,
+      "n": 42247,
+      "rate": 0.0814259001
+    },
+    {
+      "cohort": "All written",
+      "theme": "wrong_item",
+      "orders": 325,
+      "n": 42247,
+      "rate": 0.0076928539
+    },
+    {
+      "cohort": "All written",
+      "theme": "defective",
+      "orders": 1024,
+      "n": 42247,
+      "rate": 0.0242384075
+    },
+    {
+      "cohort": "All written",
+      "theme": "description_mismatch",
+      "orders": 205,
+      "n": 42247,
+      "rate": 0.0048524156
+    },
+    {
+      "cohort": "All written",
+      "theme": "praise",
+      "orders": 16711,
+      "n": 42247,
+      "rate": 0.3955547139
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "late_delivery",
+      "orders": 410,
+      "n": 10825,
+      "rate": 0.0378752887
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "never_arrived",
+      "orders": 2958,
+      "n": 10825,
+      "rate": 0.273256351
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "wrong_item",
+      "orders": 249,
+      "n": 10825,
+      "rate": 0.0230023095
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "defective",
+      "orders": 687,
+      "n": 10825,
+      "rate": 0.0634642032
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "description_mismatch",
+      "orders": 163,
+      "n": 10825,
+      "rate": 0.0150577367
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "praise",
+      "orders": 219,
+      "n": 10825,
+      "rate": 0.0202309469
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "late_delivery",
+      "orders": 63,
+      "n": 4573,
+      "rate": 0.0137765143
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "never_arrived",
+      "orders": 502,
+      "n": 4573,
+      "rate": 0.1097747649
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "wrong_item",
+      "orders": 200,
+      "n": 4573,
+      "rate": 0.0437349661
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "defective",
+      "orders": 591,
+      "n": 4573,
+      "rate": 0.1292368248
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "description_mismatch",
+      "orders": 142,
+      "n": 4573,
+      "rate": 0.0310518259
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "praise",
+      "orders": 167,
+      "n": 4573,
+      "rate": 0.0365186967
+    }
+  ],
+  "ml_cluster_selection": [
+    {
+      "k": 2,
+      "silhouette": 0.7950574209,
+      "min_cluster_share": 0.0123195876,
+      "inertia": 225726.8485526256,
+      "train_n": 77600,
+      "silhouette_n": 2500,
+      "selected": true
+    },
+    {
+      "k": 3,
+      "silhouette": 0.3766152909,
+      "min_cluster_share": 0.0123195876,
+      "inertia": 172259.2470558495,
+      "train_n": 77600,
+      "silhouette_n": 2500,
+      "selected": false
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3847947946,
+      "min_cluster_share": 0.0123195876,
+      "inertia": 124278.8406833569,
+      "train_n": 77600,
+      "silhouette_n": 2500,
+      "selected": false
+    },
+    {
+      "k": 5,
+      "silhouette": 0.4064816967,
+      "min_cluster_share": 0.0123195876,
+      "inertia": 93856.7718475275,
+      "train_n": 77600,
+      "silhouette_n": 2500,
+      "selected": false
+    },
+    {
+      "k": 6,
+      "silhouette": 0.3379310755,
+      "min_cluster_share": 0.0123195876,
+      "inertia": 79840.409755416,
+      "train_n": 77600,
+      "silhouette_n": 2500,
+      "selected": false
+    }
+  ],
+  "ml_cluster_profiles": [
+    {
+      "cluster": "C1",
+      "orders": 1272,
+      "rated": 1258,
+      "low": 598,
+      "eligible_delivery": 1272,
+      "late": 13,
+      "median_days_vs": -16.0,
+      "median_freight_share": 0.2005343137,
+      "mean_items": 2.4245283019,
+      "mean_sellers": 2.0518867925,
+      "low_rate": 0.4753577107,
+      "late_rate": 0.0102201258
+    },
+    {
+      "cluster": "C2",
+      "orders": 94931,
+      "rated": 94302,
+      "low": 11620,
+      "eligible_delivery": 94931,
+      "late": 6518,
+      "median_days_vs": -12.0,
+      "median_freight_share": 0.1832560676,
+      "mean_items": 1.1249012441,
+      "mean_sellers": 1.0,
+      "low_rate": 0.1232211406,
+      "late_rate": 0.0686603954
+    },
+    {
+      "cluster": "Canceled",
+      "orders": 580,
+      "rated": 561,
+      "low": 426,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.1585239736,
+      "mean_items": 0.9086206897,
+      "mean_sellers": 0.7724137931,
+      "low_rate": 0.7593582888,
+      "late_rate": null
+    },
+    {
+      "cluster": "Delivered without usable features",
+      "orders": 8,
+      "rated": 8,
+      "low": 1,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.0989811704,
+      "mean_items": 1.0,
+      "mean_sellers": 1.0,
+      "low_rate": 0.125,
+      "late_rate": null
+    },
+    {
+      "cluster": "Unavailable",
+      "orders": 602,
+      "rated": 588,
+      "low": 498,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": null,
+      "mean_items": 0.0,
+      "mean_sellers": 0.0,
+      "low_rate": 0.8469387755,
+      "late_rate": null
+    },
+    {
+      "cluster": "Undelivered",
+      "orders": 1699,
+      "rated": 1613,
+      "low": 1221,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.1777004924,
+      "mean_items": 1.1018246027,
+      "mean_sellers": 0.9982342554,
+      "low_rate": 0.7569745815,
+      "late_rate": null
+    }
+  ],
+  "ml_cluster_stability": [
+    {
+      "purchase_month": "2018-06-01T00:00:00.000",
+      "n": 6096,
+      "adjusted_rand": 0.2402019034,
+      "silhouette_fixed": 0.7928877577
+    },
+    {
+      "purchase_month": "2018-07-01T00:00:00.000",
+      "n": 6156,
+      "adjusted_rand": 1.0,
+      "silhouette_fixed": 0.808711843
+    },
+    {
+      "purchase_month": "2018-08-01T00:00:00.000",
+      "n": 6351,
+      "adjusted_rand": 1.0,
+      "silhouette_fixed": 0.8184777959
+    }
+  ],
+  "ml_forecast_metrics": [
+    {
+      "series": "merchandise_brl",
+      "method": "same_weekday",
+      "mae": 7508.4088888889,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25T00:00:00.000",
+      "last_date": "2018-08-26T00:00:00.000",
+      "converged_fits": 9
+    },
+    {
+      "series": "merchandise_brl",
+      "method": "holt_winters",
+      "mae": 6252.9185351126,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25T00:00:00.000",
+      "last_date": "2018-08-26T00:00:00.000",
+      "converged_fits": 9
+    },
+    {
+      "series": "orders",
+      "method": "same_weekday",
+      "mae": 56.9841269841,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25T00:00:00.000",
+      "last_date": "2018-08-26T00:00:00.000",
+      "converged_fits": 9
+    },
+    {
+      "series": "orders",
+      "method": "holt_winters",
+      "mae": 46.5714652145,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25T00:00:00.000",
+      "last_date": "2018-08-26T00:00:00.000",
+      "converged_fits": 9
+    }
+  ],
+  "ml_late_metrics": [
+    {
+      "model": "FIFO",
+      "alerts": 4463,
+      "true_late": 129,
+      "precision": 0.0289043244,
+      "late_captured_per_day": 1.402173913,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 94,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "Checkout baseline",
+      "alerts": 4463,
+      "true_late": 249,
+      "precision": 0.0557920681,
+      "late_captured_per_day": 2.7065217391,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 105,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ distance",
+      "alerts": 4463,
+      "true_late": 191,
+      "precision": 0.0427963253,
+      "late_captured_per_day": 2.0760869565,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 95,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ seller history",
+      "alerts": 4463,
+      "true_late": 187,
+      "precision": 0.0419000672,
+      "late_captured_per_day": 2.0326086957,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 88,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ holiday",
+      "alerts": 4463,
+      "true_late": 165,
+      "precision": 0.0369706475,
+      "late_captured_per_day": 1.7934782609,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 92,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    }
+  ]
+}

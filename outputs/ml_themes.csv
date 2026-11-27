@@ -1,0 +1,19 @@
+cohort,theme,orders,n,rate
+All written,late_delivery,688,42247,0.016285180012781973
+All written,never_arrived,3440,42247,0.08142590006390986
+All written,wrong_item,325,42247,0.0076928539304566
+All written,defective,1024,42247,0.024238407460884796
+All written,description_mismatch,205,42247,0.004852415556134164
+All written,praise,16711,42247,0.3955547139441854
+Low-rated written,late_delivery,410,10825,0.03787528868360277
+Low-rated written,never_arrived,2958,10825,0.273256351039261
+Low-rated written,wrong_item,249,10825,0.02300230946882217
+Low-rated written,defective,687,10825,0.06346420323325636
+Low-rated written,description_mismatch,163,10825,0.015057736720554273
+Low-rated written,praise,219,10825,0.02023094688221709
+On-time single-item low-rated written,late_delivery,63,4573,0.0137765143232014
+On-time single-item low-rated written,never_arrived,502,4573,0.10977476492455718
+On-time single-item low-rated written,wrong_item,200,4573,0.04373496610540127
+On-time single-item low-rated written,defective,591,4573,0.12923682484146073
+On-time single-item low-rated written,description_mismatch,142,4573,0.031051825934834902
+On-time single-item low-rated written,praise,167,4573,0.036518696698010056

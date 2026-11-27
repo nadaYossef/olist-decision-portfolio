@@ -1,0 +1,8 @@
+link,orphan_rows
+order items → orders,0
+payments → orders,0
+reviews → orders,0
+orders → customers,0
+items → product,0
+items → seller,0
+orders → date,0

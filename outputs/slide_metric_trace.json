@@ -1,0 +1,1423 @@
+{
+  "kpi": [
+    {
+      "orders": 99092,
+      "item_value": "13541712.78",
+      "delivery_n": 96203,
+      "avg_actual_days": 12.538460850026144,
+      "late_n": 96203,
+      "late_orders": 6531,
+      "late_rate": 0.06788769580990198,
+      "rated_orders": 98330,
+      "low_rating_orders": 14364,
+      "low_rating_rate": 0.14607952811959726
+    }
+  ],
+  "lanes": [
+    {
+      "lane": "SP \u2192 RJ",
+      "orders": 8296,
+      "delivery_n": 8031,
+      "avg_actual_days": 16.33287915144788,
+      "p50_actual_days": 12.871331018518518,
+      "p90_actual_days": 30.980208333333334,
+      "avg_promised_days": 26.956418876852197,
+      "late_n": 8031,
+      "late_orders": 1147,
+      "late_rate": 0.14282156643008342,
+      "avg_days_late": 13.468177855274629,
+      "excess_late_days": 15448,
+      "p90_approval_days": 1.3615208333333326,
+      "p90_handoff_days": 6.3165254629629635,
+      "p90_transit_days": 26.750428240740742
+    },
+    {
+      "lane": "SP \u2192 SP",
+      "orders": 30916,
+      "delivery_n": 30254,
+      "avg_actual_days": 7.946442068266488,
+      "p50_actual_days": 6.566869212962963,
+      "p90_actual_days": 14.280423611111113,
+      "avg_promised_days": 17.84643352945065,
+      "late_n": 30254,
+      "late_orders": 1424,
+      "late_rate": 0.047068156276855955,
+      "avg_days_late": 7.768258426966292,
+      "excess_late_days": 11062,
+      "p90_approval_days": 1.3854351851851852,
+      "p90_handoff_days": 5.912956018518519,
+      "p90_transit_days": 9.491140046296298
+    },
+    {
+      "lane": "SP \u2192 MG",
+      "orders": 7426,
+      "delivery_n": 7307,
+      "avg_actual_days": 12.376071882492228,
+      "p50_actual_days": 10.807164351851851,
+      "p90_actual_days": 20.809828703703705,
+      "avg_promised_days": 24.868755987409333,
+      "late_n": 7307,
+      "late_orders": 391,
+      "late_rate": 0.05351033255782127,
+      "avg_days_late": 7.7621483375959075,
+      "excess_late_days": 3035,
+      "p90_approval_days": 1.4383576388888888,
+      "p90_handoff_days": 6.082675925925927,
+      "p90_transit_days": 15.770731481481487
+    },
+    {
+      "lane": "SP \u2192 BA",
+      "orders": 2349,
+      "delivery_n": 2275,
+      "avg_actual_days": 19.870714621489682,
+      "p50_actual_days": 17.722939814814815,
+      "p90_actual_days": 32.19831481481482,
+      "avg_promised_days": 30.437362637362636,
+      "late_n": 2275,
+      "late_orders": 297,
+      "late_rate": 0.13054945054945055,
+      "avg_days_late": 10.191919191919192,
+      "excess_late_days": 3027,
+      "p90_approval_days": 1.5313518518518525,
+      "p90_handoff_days": 6.0227268518518535,
+      "p90_transit_days": 28.07019675925926
+    },
+    {
+      "lane": "SP \u2192 RS",
+      "orders": 3583,
+      "delivery_n": 3530,
+      "avg_actual_days": 16.221252390226642,
+      "p50_actual_days": 13.92137152777778,
+      "p90_actual_days": 27.188026620370366,
+      "avg_promised_days": 30.23116147308782,
+      "late_n": 3530,
+      "late_orders": 238,
+      "late_rate": 0.06742209631728045,
+      "avg_days_late": 10.722689075630251,
+      "excess_late_days": 2552,
+      "p90_approval_days": 1.5644733796296293,
+      "p90_handoff_days": 5.722523148148148,
+      "p90_transit_days": 22.83642708333333
+    },
+    {
+      "lane": "SP \u2192 CE",
+      "orders": 996,
+      "delivery_n": 958,
+      "avg_actual_days": 21.26760878179852,
+      "p50_actual_days": 18.367528935185184,
+      "p90_actual_days": 33.905363425925934,
+      "avg_promised_days": 31.87473903966597,
+      "late_n": 958,
+      "late_orders": 133,
+      "late_rate": 0.13883089770354906,
+      "avg_days_late": 13.93233082706767,
+      "excess_late_days": 1853,
+      "p90_approval_days": 1.462180555555554,
+      "p90_handoff_days": 6.02982986111111,
+      "p90_transit_days": 30.03320023148148
+    }
+  ],
+  "stages": [
+    {
+      "stage": "Purchase to approval",
+      "n": 94819,
+      "avg_days": 0.4008231421327943,
+      "p50_days": 0.014027777777777778,
+      "p90_days": 1.3868819444444445
+    },
+    {
+      "stage": "Approval to carrier",
+      "n": 94819,
+      "avg_days": 2.8234405939796647,
+      "p50_days": 1.8418171296296297,
+      "p90_days": 5.9885625
+    },
+    {
+      "stage": "Carrier to customer",
+      "n": 94819,
+      "avg_days": 9.373891491313112,
+      "p50_days": 7.115046296296296,
+      "p90_days": 18.959233796296296
+    }
+  ],
+  "states": [
+    {
+      "customer_state": "RJ",
+      "orders": 12792,
+      "delivery_n": 12310,
+      "avg_actual_days": 15.296848779221905,
+      "p50_actual_days": 12.03607638888889,
+      "p90_actual_days": 29.07984027777778,
+      "avg_promised_days": 26.907798537774166,
+      "late_n": 12310,
+      "late_orders": 1495,
+      "late_rate": 0.12144597887896019,
+      "avg_days_late": 13.522408026755853,
+      "excess_late_days": 20216,
+      "p90_approval_days": 1.3487962962962983,
+      "p90_handoff_days": 6.176145833333333,
+      "p90_transit_days": 24.178253472222227
+    },
+    {
+      "customer_state": "SP",
+      "orders": 41621,
+      "delivery_n": 40399,
+      "avg_actual_days": 8.737594713221727,
+      "p50_actual_days": 7.203969907407408,
+      "p90_actual_days": 15.696675925925938,
+      "avg_promised_days": 19.698259857917275,
+      "late_n": 40399,
+      "late_orders": 1817,
+      "late_rate": 0.044976360801009925,
+      "avg_days_late": 8.316455696202532,
+      "excess_late_days": 15111,
+      "p90_approval_days": 1.3903587962962962,
+      "p90_handoff_days": 5.9417650462963,
+      "p90_transit_days": 11.074635416666666
+    },
+    {
+      "customer_state": "BA",
+      "orders": 3376,
+      "delivery_n": 3253,
+      "avg_actual_days": 19.334133641595823,
+      "p50_actual_days": 16.913194444444443,
+      "p90_actual_days": 31.826331018518523,
+      "avg_promised_days": 30.042114970796188,
+      "late_n": 3253,
+      "late_orders": 396,
+      "late_rate": 0.12173378419920074,
+      "avg_days_late": 12.022727272727273,
+      "excess_late_days": 4761,
+      "p90_approval_days": 1.5663541666666667,
+      "p90_handoff_days": 6.0567268518518524,
+      "p90_transit_days": 27.329136574074077
+    },
+    {
+      "customer_state": "MG",
+      "orders": 11591,
+      "delivery_n": 11319,
+      "avg_actual_days": 11.984529103187676,
+      "p50_actual_days": 10.305891203703704,
+      "p90_actual_days": 20.151768518518523,
+      "avg_promised_days": 25.09461966604824,
+      "late_n": 11319,
+      "late_orders": 519,
+      "late_rate": 0.04585210707659687,
+      "avg_days_late": 8.400770712909441,
+      "excess_late_days": 4360,
+      "p90_approval_days": 1.4221527777777778,
+      "p90_handoff_days": 6.028784722222222,
+      "p90_transit_days": 15.177324074074075
+    },
+    {
+      "customer_state": "RS",
+      "orders": 5441,
+      "delivery_n": 5327,
+      "avg_actual_days": 15.288672499113588,
+      "p50_actual_days": 13.173275462962962,
+      "p90_actual_days": 25.869560185185197,
+      "avg_promised_days": 29.07227332457293,
+      "late_n": 5327,
+      "late_orders": 325,
+      "late_rate": 0.06100994931481134,
+      "avg_days_late": 10.24,
+      "excess_late_days": 3328,
+      "p90_approval_days": 1.5305497685185185,
+      "p90_handoff_days": 5.84780324074074,
+      "p90_transit_days": 21.704184027777778
+    },
+    {
+      "customer_state": "CE",
+      "orders": 1328,
+      "delivery_n": 1273,
+      "avg_actual_days": 21.23845844789215,
+      "p50_actual_days": 18.170833333333334,
+      "p90_actual_days": 34.655099537037025,
+      "avg_promised_days": 31.8012568735271,
+      "late_n": 1273,
+      "late_orders": 176,
+      "late_rate": 0.13825608798114689,
+      "avg_days_late": 15.181818181818182,
+      "excess_late_days": 2672,
+      "p90_approval_days": 1.5430590277777787,
+      "p90_handoff_days": 6.060543981481481,
+      "p90_transit_days": 30.40458796296296
+    },
+    {
+      "customer_state": "SC",
+      "orders": 3625,
+      "delivery_n": 3537,
+      "avg_actual_days": 14.946139979214491,
+      "p50_actual_days": 13.007175925925926,
+      "p90_actual_days": 25.759231481481482,
+      "avg_promised_days": 26.33474696070116,
+      "late_n": 3537,
+      "late_orders": 291,
+      "late_rate": 0.08227311280746395,
+      "avg_days_late": 8.312714776632303,
+      "excess_late_days": 2419,
+      "p90_approval_days": 1.4741805555555558,
+      "p90_handoff_days": 5.9965115740740735,
+      "p90_transit_days": 21.022261574074072
+    },
+    {
+      "customer_state": "ES",
+      "orders": 2029,
+      "delivery_n": 1992,
+      "avg_actual_days": 15.775735616075432,
+      "p50_actual_days": 13.632922453703703,
+      "p90_actual_days": 25.345774305555558,
+      "avg_promised_days": 26.162650602409638,
+      "late_n": 1992,
+      "late_orders": 214,
+      "late_rate": 0.10742971887550201,
+      "avg_days_late": 11.299065420560748,
+      "excess_late_days": 2418,
+      "p90_approval_days": 1.4585659722222224,
+      "p90_handoff_days": 6.1910300925925945,
+      "p90_transit_days": 21.22988888888889
+    },
+    {
+      "customer_state": "PE",
+      "orders": 1645,
+      "delivery_n": 1587,
+      "avg_actual_days": 18.44987662343344,
+      "p50_actual_days": 15.702766203703703,
+      "p90_actual_days": 30.947277777777785,
+      "avg_promised_days": 31.563327032136105,
+      "late_n": 1587,
+      "late_orders": 153,
+      "late_rate": 0.09640831758034027,
+      "avg_days_late": 11.967320261437909,
+      "excess_late_days": 1831,
+      "p90_approval_days": 1.457101851851852,
+      "p90_handoff_days": 5.836699074074074,
+      "p90_transit_days": 26.908192129629633
+    },
+    {
+      "customer_state": "PR",
+      "orders": 5025,
+      "delivery_n": 4903,
+      "avg_actual_days": 11.973149226947267,
+      "p50_actual_days": 10.422361111111112,
+      "p90_actual_days": 20.098180555555558,
+      "avg_promised_days": 25.13685498674281,
+      "late_n": 4903,
+      "late_orders": 199,
+      "late_rate": 0.0405873954721599,
+      "avg_days_late": 8.321608040201005,
+      "excess_late_days": 1656,
+      "p90_approval_days": 1.5018541666666667,
+      "p90_handoff_days": 5.858990740740742,
+      "p90_transit_days": 15.257412037037039
+    },
+    {
+      "customer_state": "GO",
+      "orders": 2011,
+      "delivery_n": 1950,
+      "avg_actual_days": 15.611612434710326,
+      "p50_actual_days": 13.949722222222222,
+      "p90_actual_days": 24.832936342592596,
+      "avg_promised_days": 27.604102564102565,
+      "late_n": 1950,
+      "late_orders": 128,
+      "late_rate": 0.06564102564102564,
+      "avg_days_late": 11.3671875,
+      "excess_late_days": 1455,
+      "p90_approval_days": 1.626324074074074,
+      "p90_handoff_days": 5.6914097222222235,
+      "p90_transit_days": 20.403408564814814
+    },
+    {
+      "customer_state": "PA",
+      "orders": 971,
+      "delivery_n": 942,
+      "avg_actual_days": 23.75709204460562,
+      "p50_actual_days": 21.066678240740742,
+      "p90_actual_days": 39.33420601851851,
+      "avg_promised_days": 37.669851380042466,
+      "late_n": 942,
+      "late_orders": 106,
+      "late_rate": 0.11252653927813164,
+      "avg_days_late": 12.820754716981131,
+      "excess_late_days": 1359,
+      "p90_approval_days": 1.5080520833333333,
+      "p90_handoff_days": 6.094726851851852,
+      "p90_transit_days": 35.31381944444444
+    },
+    {
+      "customer_state": "MA",
+      "orders": 743,
+      "delivery_n": 713,
+      "avg_actual_days": 21.535556513297994,
+      "p50_actual_days": 19.182962962962964,
+      "p90_actual_days": 34.24109722222224,
+      "avg_promised_days": 30.890603085553998,
+      "late_n": 713,
+      "late_orders": 125,
+      "late_rate": 0.1753155680224404,
+      "avg_days_late": 10.504,
+      "excess_late_days": 1313,
+      "p90_approval_days": 1.5979143518518517,
+      "p90_handoff_days": 6.245177083333334,
+      "p90_transit_days": 29.038546296296303
+    },
+    {
+      "customer_state": "PI",
+      "orders": 493,
+      "delivery_n": 475,
+      "avg_actual_days": 19.4408315545809,
+      "p50_actual_days": 16.278622685185184,
+      "p90_actual_days": 30.095798611111114,
+      "avg_promised_days": 30.625263157894736,
+      "late_n": 475,
+      "late_orders": 66,
+      "late_rate": 0.13894736842105262,
+      "avg_days_late": 13.348484848484848,
+      "excess_late_days": 881,
+      "p90_approval_days": 1.3444652777777781,
+      "p90_handoff_days": 5.6789513888888905,
+      "p90_transit_days": 26.479782407407413
+    },
+    {
+      "customer_state": "DF",
+      "orders": 2134,
+      "delivery_n": 2074,
+      "avg_actual_days": 12.9385717347048,
+      "p50_actual_days": 11.360746527777778,
+      "p90_actual_days": 21.569893518518526,
+      "avg_promised_days": 24.84956605593057,
+      "late_n": 2074,
+      "late_orders": 118,
+      "late_rate": 0.05689488910318226,
+      "avg_days_late": 7.415254237288136,
+      "excess_late_days": 875,
+      "p90_approval_days": 1.4289583333333336,
+      "p90_handoff_days": 5.996918981481482,
+      "p90_transit_days": 17.22337152777778
+    },
+    {
+      "customer_state": "SE",
+      "orders": 347,
+      "delivery_n": 332,
+      "avg_actual_days": 21.438612226684516,
+      "p50_actual_days": 17.92791666666667,
+      "p90_actual_days": 35.4309050925926,
+      "avg_promised_days": 31.234939759036145,
+      "late_n": 332,
+      "late_orders": 51,
+      "late_rate": 0.1536144578313253,
+      "avg_days_late": 16.19607843137255,
+      "excess_late_days": 826,
+      "p90_approval_days": 1.2531493055555558,
+      "p90_handoff_days": 6.521226851851852,
+      "p90_transit_days": 30.1404525462963
+    },
+    {
+      "customer_state": "AL",
+      "orders": 411,
+      "delivery_n": 396,
+      "avg_actual_days": 24.522339015151513,
+      "p50_actual_days": 22.32938078703704,
+      "p90_actual_days": 39.61049768518519,
+      "avg_promised_days": 33.12373737373738,
+      "late_n": 396,
+      "late_orders": 85,
+      "late_rate": 0.21464646464646464,
+      "avg_days_late": 9.541176470588235,
+      "excess_late_days": 811,
+      "p90_approval_days": 1.7753819444444443,
+      "p90_handoff_days": 6.344504629629631,
+      "p90_transit_days": 35.967129629629625
+    },
+    {
+      "customer_state": "RN",
+      "orders": 481,
+      "delivery_n": 470,
+      "avg_actual_days": 19.21091440110325,
+      "p50_actual_days": 16.04712962962963,
+      "p90_actual_days": 32.642739583333345,
+      "avg_promised_days": 32.6,
+      "late_n": 470,
+      "late_orders": 44,
+      "late_rate": 0.09361702127659574,
+      "avg_days_late": 14.477272727272727,
+      "excess_late_days": 637,
+      "p90_approval_days": 1.4298483796296297,
+      "p90_handoff_days": 6.4216643518518515,
+      "p90_transit_days": 27.038539351851853
+    },
+    {
+      "customer_state": "MS",
+      "orders": 715,
+      "delivery_n": 701,
+      "avg_actual_days": 15.618319018465684,
+      "p50_actual_days": 13.943796296296297,
+      "p90_actual_days": 24.653425925925927,
+      "avg_promised_days": 26.59771754636234,
+      "late_n": 701,
+      "late_orders": 68,
+      "late_rate": 0.09700427960057062,
+      "avg_days_late": 8.338235294117647,
+      "excess_late_days": 567,
+      "p90_approval_days": 1.5283912037037037,
+      "p90_handoff_days": 6.050486111111111,
+      "p90_transit_days": 19.988020833333334
+    },
+    {
+      "customer_state": "MT",
+      "orders": 904,
+      "delivery_n": 885,
+      "avg_actual_days": 18.06822088826114,
+      "p50_actual_days": 16.11608796296296,
+      "p90_actual_days": 27.76933564814815,
+      "avg_promised_days": 32.33220338983051,
+      "late_n": 885,
+      "late_orders": 53,
+      "late_rate": 0.059887005649717516,
+      "avg_days_late": 10.641509433962264,
+      "excess_late_days": 564,
+      "p90_approval_days": 1.623601851851852,
+      "p90_handoff_days": 5.449506944444445,
+      "p90_transit_days": 23.936722222222222
+    },
+    {
+      "customer_state": "PB",
+      "orders": 535,
+      "delivery_n": 516,
+      "avg_actual_days": 20.393254602713153,
+      "p50_actual_days": 18.15217013888889,
+      "p90_actual_days": 34.919328703703705,
+      "avg_promised_days": 33.58914728682171,
+      "late_n": 516,
+      "late_orders": 54,
+      "late_rate": 0.10465116279069768,
+      "avg_days_late": 10.333333333333334,
+      "excess_late_days": 558,
+      "p90_approval_days": 1.8374479166666666,
+      "p90_handoff_days": 6.662123842592593,
+      "p90_transit_days": 30.865011574074074
+    },
+    {
+      "customer_state": "RR",
+      "orders": 44,
+      "delivery_n": 40,
+      "avg_actual_days": 29.907657986111115,
+      "p50_actual_days": 25.131105324074074,
+      "p90_actual_days": 53.19724189814815,
+      "avg_promised_days": 46.125,
+      "late_n": 40,
+      "late_orders": 5,
+      "late_rate": 0.125,
+      "avg_days_late": 36.4,
+      "excess_late_days": 182,
+      "p90_approval_days": 1.0958518518518523,
+      "p90_handoff_days": 5.4836226851851855,
+      "p90_transit_days": 39.79876736111113
+    },
+    {
+      "customer_state": "TO",
+      "orders": 280,
+      "delivery_n": 274,
+      "avg_actual_days": 17.65806260982698,
+      "p50_actual_days": 15.865885416666668,
+      "p90_actual_days": 27.954525462962962,
+      "avg_promised_days": 29.72992700729927,
+      "late_n": 274,
+      "late_orders": 27,
+      "late_rate": 0.09854014598540146,
+      "avg_days_late": 6.518518518518518,
+      "excess_late_days": 176,
+      "p90_approval_days": 1.568662037037037,
+      "p90_handoff_days": 6.075260416666667,
+      "p90_transit_days": 23.778466435185187
+    },
+    {
+      "customer_state": "AP",
+      "orders": 68,
+      "delivery_n": 67,
+      "avg_actual_days": 27.185067716970703,
+      "p50_actual_days": 24.347025462962964,
+      "p90_actual_days": 34.664689814814814,
+      "avg_promised_days": 46.865671641791046,
+      "late_n": 67,
+      "late_orders": 2,
+      "late_rate": 0.029850746268656716,
+      "avg_days_late": 72.5,
+      "excess_late_days": 145,
+      "p90_approval_days": 1.9476458333333324,
+      "p90_handoff_days": 5.5991226851851845,
+      "p90_transit_days": 29.232824074074074
+    },
+    {
+      "customer_state": "AM",
+      "orders": 148,
+      "delivery_n": 145,
+      "avg_actual_days": 26.42599090038314,
+      "p50_actual_days": 25.875138888888888,
+      "p90_actual_days": 39.13307175925926,
+      "avg_promised_days": 45.92413793103448,
+      "late_n": 145,
+      "late_orders": 4,
+      "late_rate": 0.027586206896551724,
+      "avg_days_late": 30.25,
+      "excess_late_days": 121,
+      "p90_approval_days": 1.3533402777777777,
+      "p90_handoff_days": 4.997934027777778,
+      "p90_transit_days": 35.3607337962963
+    },
+    {
+      "customer_state": "AC",
+      "orders": 81,
+      "delivery_n": 80,
+      "avg_actual_days": 21.03571296296296,
+      "p50_actual_days": 18.356527777777778,
+      "p90_actual_days": 31.078591435185196,
+      "avg_promised_days": 41.725,
+      "late_n": 80,
+      "late_orders": 3,
+      "late_rate": 0.0375,
+      "avg_days_late": 18.666666666666668,
+      "excess_late_days": 56,
+      "p90_approval_days": 1.6571712962962972,
+      "p90_handoff_days": 5.519076388888891,
+      "p90_transit_days": 26.057378472222222
+    },
+    {
+      "customer_state": "RO",
+      "orders": 253,
+      "delivery_n": 243,
+      "avg_actual_days": 19.37203651310776,
+      "p50_actual_days": 17.582361111111112,
+      "p90_actual_days": 29.526287037037036,
+      "avg_promised_days": 39.38683127572016,
+      "late_n": 243,
+      "late_orders": 7,
+      "late_rate": 0.02880658436213992,
+      "avg_days_late": 5.571428571428571,
+      "excess_late_days": 39,
+      "p90_approval_days": 1.5835208333333335,
+      "p90_handoff_days": 5.0201122685185195,
+      "p90_transit_days": 25.344905092592594
+    }
+  ],
+  "quality": [
+    {
+      "category": "office_furniture",
+      "on_time_rated_n": 920,
+      "on_time_low_n": 132,
+      "on_time_low_rate": 0.14347826086956522,
+      "all_rated_n": 1004,
+      "all_low_n": 184,
+      "all_low_rate": 0.18326693227091634
+    },
+    {
+      "category": "audio",
+      "on_time_rated_n": 286,
+      "on_time_low_n": 40,
+      "on_time_low_rate": 0.13986013986013987,
+      "all_rated_n": 325,
+      "all_low_n": 70,
+      "all_low_rate": 0.2153846153846154
+    },
+    {
+      "category": "construction_tools_safety",
+      "on_time_rated_n": 136,
+      "on_time_low_n": 19,
+      "on_time_low_rate": 0.13970588235294118,
+      "all_rated_n": 139,
+      "all_low_n": 22,
+      "all_low_rate": 0.15827338129496402
+    },
+    {
+      "category": "home_confort",
+      "on_time_rated_n": 283,
+      "on_time_low_n": 32,
+      "on_time_low_rate": 0.11307420494699646,
+      "all_rated_n": 315,
+      "all_low_n": 50,
+      "all_low_rate": 0.15873015873015872
+    },
+    {
+      "category": "air_conditioning",
+      "on_time_rated_n": 197,
+      "on_time_low_n": 22,
+      "on_time_low_rate": 0.1116751269035533,
+      "all_rated_n": 205,
+      "all_low_n": 27,
+      "all_low_rate": 0.13170731707317074
+    }
+  ],
+  "q_pool": [
+    {
+      "rate": 0.07461251344341115
+    }
+  ],
+  "ratings": [
+    {
+      "delivery_group": "On time",
+      "orders": 89672,
+      "rated_orders": 89182,
+      "low_rating_orders": 8241,
+      "low_rating_rate": 0.0924065394362091
+    },
+    {
+      "delivery_group": "Late",
+      "orders": 6531,
+      "rated_orders": 6378,
+      "low_rating_orders": 3977,
+      "low_rating_rate": 0.623549702100972
+    },
+    {
+      "delivery_group": "Undelivered, other status",
+      "orders": 1699,
+      "rated_orders": 1613,
+      "low_rating_orders": 1221,
+      "low_rating_rate": 0.7569745815251085
+    },
+    {
+      "delivery_group": "Canceled or unavailable",
+      "orders": 1182,
+      "rated_orders": 1149,
+      "low_rating_orders": 924,
+      "low_rating_rate": 0.804177545691906
+    },
+    {
+      "delivery_group": "Delivered, timing unavailable",
+      "orders": 8,
+      "rated_orders": 8,
+      "low_rating_orders": 1,
+      "low_rating_rate": 0.125
+    }
+  ],
+  "rival": [
+    {
+      "qualifying_categories": 16,
+      "categories_with_higher_late_low_rate": 16,
+      "qualifying_on_time_reviews": 64965,
+      "qualifying_late_reviews": 4882
+    }
+  ],
+  "scope": [
+    {
+      "months": 20,
+      "text_n": 42247,
+      "score_only": 56083,
+      "unrated": 762
+    }
+  ],
+  "tail": [
+    {
+      "n": 20
+    }
+  ],
+  "nlp": [
+    {
+      "model": "Keywords",
+      "theme": "praise",
+      "precision": 0.9375,
+      "recall": 0.8333333333333334,
+      "f1": 0.8823529411764706,
+      "positives": 36,
+      "test_n": 100,
+      "predicted_n": 32,
+      "true_positive": 30
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "praise",
+      "precision": 0.84375,
+      "recall": 0.75,
+      "f1": 0.7941176470588235,
+      "positives": 36,
+      "test_n": 100,
+      "predicted_n": 32,
+      "true_positive": 27
+    },
+    {
+      "model": "Keywords",
+      "theme": "late_delivery",
+      "precision": 0.8461538461538461,
+      "recall": 0.5789473684210527,
+      "f1": 0.6875,
+      "positives": 19,
+      "test_n": 100,
+      "predicted_n": 13,
+      "true_positive": 11
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "late_delivery",
+      "precision": 1.0,
+      "recall": 0.5789473684210527,
+      "f1": 0.7333333333333333,
+      "positives": 19,
+      "test_n": 100,
+      "predicted_n": 11,
+      "true_positive": 11
+    },
+    {
+      "model": "Keywords",
+      "theme": "defective",
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 15,
+      "true_positive": 15
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "defective",
+      "precision": 0.8181818181818182,
+      "recall": 0.5625,
+      "f1": 0.6666666666666666,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 11,
+      "true_positive": 9
+    },
+    {
+      "model": "Keywords",
+      "theme": "description_mismatch",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 12
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "description_mismatch",
+      "precision": 0.9230769230769231,
+      "recall": 0.75,
+      "f1": 0.8275862068965517,
+      "positives": 16,
+      "test_n": 100,
+      "predicted_n": 13,
+      "true_positive": 12
+    },
+    {
+      "model": "Keywords",
+      "theme": "never_arrived",
+      "precision": 0.6470588235294118,
+      "recall": 0.7333333333333333,
+      "f1": 0.6875,
+      "positives": 15,
+      "test_n": 100,
+      "predicted_n": 17,
+      "true_positive": 11
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "never_arrived",
+      "precision": 0.75,
+      "recall": 0.8,
+      "f1": 0.7741935483870968,
+      "positives": 15,
+      "test_n": 100,
+      "predicted_n": 16,
+      "true_positive": 12
+    },
+    {
+      "model": "Keywords",
+      "theme": "wrong_item",
+      "precision": 0.9166666666666666,
+      "recall": 0.7857142857142857,
+      "f1": 0.8461538461538461,
+      "positives": 14,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 11
+    },
+    {
+      "model": "TF-IDF + logistic",
+      "theme": "wrong_item",
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "f1": 0.7692307692307693,
+      "positives": 14,
+      "test_n": 100,
+      "predicted_n": 12,
+      "true_positive": 10
+    }
+  ],
+  "themes": [
+    {
+      "cohort": "All written",
+      "theme": "late_delivery",
+      "orders": 688,
+      "n": 42247,
+      "rate": 0.016285180012781973
+    },
+    {
+      "cohort": "All written",
+      "theme": "never_arrived",
+      "orders": 3440,
+      "n": 42247,
+      "rate": 0.08142590006390986
+    },
+    {
+      "cohort": "All written",
+      "theme": "wrong_item",
+      "orders": 325,
+      "n": 42247,
+      "rate": 0.0076928539304566
+    },
+    {
+      "cohort": "All written",
+      "theme": "defective",
+      "orders": 1024,
+      "n": 42247,
+      "rate": 0.024238407460884796
+    },
+    {
+      "cohort": "All written",
+      "theme": "description_mismatch",
+      "orders": 205,
+      "n": 42247,
+      "rate": 0.004852415556134164
+    },
+    {
+      "cohort": "All written",
+      "theme": "praise",
+      "orders": 16711,
+      "n": 42247,
+      "rate": 0.3955547139441854
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "late_delivery",
+      "orders": 410,
+      "n": 10825,
+      "rate": 0.03787528868360277
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "never_arrived",
+      "orders": 2958,
+      "n": 10825,
+      "rate": 0.273256351039261
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "wrong_item",
+      "orders": 249,
+      "n": 10825,
+      "rate": 0.02300230946882217
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "defective",
+      "orders": 687,
+      "n": 10825,
+      "rate": 0.06346420323325636
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "description_mismatch",
+      "orders": 163,
+      "n": 10825,
+      "rate": 0.015057736720554273
+    },
+    {
+      "cohort": "Low-rated written",
+      "theme": "praise",
+      "orders": 219,
+      "n": 10825,
+      "rate": 0.02023094688221709
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "late_delivery",
+      "orders": 63,
+      "n": 4573,
+      "rate": 0.0137765143232014
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "never_arrived",
+      "orders": 502,
+      "n": 4573,
+      "rate": 0.10977476492455718
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "wrong_item",
+      "orders": 200,
+      "n": 4573,
+      "rate": 0.04373496610540127
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "defective",
+      "orders": 591,
+      "n": 4573,
+      "rate": 0.12923682484146073
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "description_mismatch",
+      "orders": 142,
+      "n": 4573,
+      "rate": 0.031051825934834902
+    },
+    {
+      "cohort": "On-time single-item low-rated written",
+      "theme": "praise",
+      "orders": 167,
+      "n": 4573,
+      "rate": 0.036518696698010056
+    }
+  ],
+  "attribution": [
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Unknown",
+      "orders": 7776,
+      "n": 14364,
+      "share": 0.5413533834586466
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Delivery signal",
+      "orders": 5513,
+      "n": 14364,
+      "share": 0.383806739069897
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Product signal",
+      "orders": 987,
+      "n": 14364,
+      "share": 0.06871345029239766
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Recorded late or text cue",
+      "attribution": "Both signals",
+      "orders": 88,
+      "n": 14364,
+      "share": 0.006126427179058758
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Unknown",
+      "orders": 10096,
+      "n": 14364,
+      "share": 0.7028682818156502
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Delivery signal",
+      "orders": 3193,
+      "n": 14364,
+      "share": 0.22229184071289335
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Product signal",
+      "orders": 1020,
+      "n": 14364,
+      "share": 0.07101086048454469
+    },
+    {
+      "cohort": "All low-rated",
+      "definition": "Text cues only",
+      "attribution": "Both signals",
+      "orders": 55,
+      "n": 14364,
+      "share": 0.0038290169869117235
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": "C1",
+      "orders": 1272,
+      "rated": 1258,
+      "low": 598,
+      "eligible_delivery": 1272,
+      "late": 13,
+      "median_days_vs": -16.0,
+      "median_freight_share": 0.20053431369788863,
+      "mean_items": 2.4245283018867925,
+      "mean_sellers": 2.05188679245283,
+      "low_rate": 0.4753577106518283,
+      "late_rate": 0.010220125786163521
+    },
+    {
+      "cluster": "C2",
+      "orders": 94931,
+      "rated": 94302,
+      "low": 11620,
+      "eligible_delivery": 94931,
+      "late": 6518,
+      "median_days_vs": -12.0,
+      "median_freight_share": 0.18325606763021543,
+      "mean_items": 1.1249012440614763,
+      "mean_sellers": 1.0,
+      "low_rate": 0.12322114059086764,
+      "late_rate": 0.06866039544511277
+    }
+  ],
+  "status_profiles": [
+    {
+      "cluster": "Canceled",
+      "orders": 580,
+      "rated": 561,
+      "low": 426,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.1585239736458805,
+      "mean_items": 0.9086206896551724,
+      "mean_sellers": 0.7724137931034483,
+      "low_rate": 0.7593582887700535,
+      "late_rate": null
+    },
+    {
+      "cluster": "Delivered without usable features",
+      "orders": 8,
+      "rated": 8,
+      "low": 1,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.09898117041973445,
+      "mean_items": 1.0,
+      "mean_sellers": 1.0,
+      "low_rate": 0.125,
+      "late_rate": null
+    },
+    {
+      "cluster": "Unavailable",
+      "orders": 602,
+      "rated": 588,
+      "low": 498,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": null,
+      "mean_items": 0.0,
+      "mean_sellers": 0.0,
+      "low_rate": 0.8469387755102041,
+      "late_rate": null
+    },
+    {
+      "cluster": "Undelivered",
+      "orders": 1699,
+      "rated": 1613,
+      "low": 1221,
+      "eligible_delivery": 0,
+      "late": 0,
+      "median_days_vs": null,
+      "median_freight_share": 0.17770049242414426,
+      "mean_items": 1.101824602707475,
+      "mean_sellers": 0.998234255444379,
+      "low_rate": 0.7569745815251085,
+      "late_rate": null
+    }
+  ],
+  "stability": [
+    {
+      "purchase_month": "2018-06-01 00:00:00",
+      "n": 6096,
+      "adjusted_rand": 0.24020190340451275,
+      "silhouette_fixed": 0.7928877576891246
+    },
+    {
+      "purchase_month": "2018-07-01 00:00:00",
+      "n": 6156,
+      "adjusted_rand": 1.0,
+      "silhouette_fixed": 0.8087118429892953
+    },
+    {
+      "purchase_month": "2018-08-01 00:00:00",
+      "n": 6351,
+      "adjusted_rand": 1.0,
+      "silhouette_fixed": 0.8184777959187566
+    }
+  ],
+  "forecast": [
+    {
+      "series": "merchandise_brl",
+      "method": "holt_winters",
+      "mae": 6252.918535112634,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25 00:00:00",
+      "last_date": "2018-08-26 00:00:00",
+      "converged_fits": 9
+    },
+    {
+      "series": "merchandise_brl",
+      "method": "same_weekday",
+      "mae": 7508.408888888888,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25 00:00:00",
+      "last_date": "2018-08-26 00:00:00",
+      "converged_fits": 9
+    },
+    {
+      "series": "orders",
+      "method": "holt_winters",
+      "mae": 46.571465214513395,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25 00:00:00",
+      "last_date": "2018-08-26 00:00:00",
+      "converged_fits": 9
+    },
+    {
+      "series": "orders",
+      "method": "same_weekday",
+      "mae": 56.98412698412698,
+      "n": 63,
+      "origins": 9,
+      "first_date": "2018-06-25 00:00:00",
+      "last_date": "2018-08-26 00:00:00",
+      "converged_fits": 9
+    }
+  ],
+  "risk": [
+    {
+      "model": "FIFO",
+      "alerts": 4463,
+      "true_late": 129,
+      "precision": 0.028904324445440287,
+      "late_captured_per_day": 1.4021739130434783,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 94,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "Checkout baseline",
+      "alerts": 4463,
+      "true_late": 249,
+      "precision": 0.0557920681156173,
+      "late_captured_per_day": 2.7065217391304346,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 105,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ distance",
+      "alerts": 4463,
+      "true_late": 191,
+      "precision": 0.04279632534169841,
+      "late_captured_per_day": 2.0760869565217392,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 95,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ seller history",
+      "alerts": 4463,
+      "true_late": 187,
+      "precision": 0.041900067219359176,
+      "late_captured_per_day": 2.032608695652174,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 88,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    },
+    {
+      "model": "+ holiday",
+      "alerts": 4463,
+      "true_late": 165,
+      "precision": 0.03697064754649339,
+      "late_captured_per_day": 1.7934782608695652,
+      "days": 92,
+      "test_orders": 18971,
+      "eligible_late": 672,
+      "unresolved_alerts": 92,
+      "train_n": 70756,
+      "train_late": 5328,
+      "test_labeled": 18603
+    }
+  ],
+  "matched_seller": [
+    {
+      "shared_sellers": 48,
+      "higher_rj_transit": 45,
+      "rj_n": 3679,
+      "mg_n": 3330
+    }
+  ],
+  "lane_stage": [
+    {
+      "lane": "SP \u2192 RJ",
+      "stage": "Carrier to customer",
+      "n": 8031,
+      "avg_days": 12.950764744946692,
+      "p50_days": 9.134421296296296,
+      "p90_days": 26.750428240740742
+    },
+    {
+      "lane": "SP \u2192 RJ",
+      "stage": "Approval to carrier",
+      "n": 7938,
+      "avg_days": 3.036484135149253,
+      "p50_days": 1.9728472222222222,
+      "p90_days": 6.3165254629629635
+    },
+    {
+      "lane": "SP \u2192 RJ",
+      "stage": "Purchase to approval",
+      "n": 8029,
+      "avg_days": 0.38985124381293856,
+      "p50_days": 0.01355324074074074,
+      "p90_days": 1.3615208333333326
+    }
+  ],
+  "lane_rating": [
+    {
+      "is_late": 0,
+      "rate": 0.10672921858964961,
+      "n": 6821
+    },
+    {
+      "is_late": 1,
+      "rate": 0.7475468331846565,
+      "n": 1121
+    }
+  ],
+  "seller": [
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "n": 629,
+      "low_n": 101,
+      "low_rate": 0.16057233704292528,
+      "share_of_category_low": 0.7651515151515151
+    }
+  ],
+  "products": [
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "product_id": "2a5806f10d0f00e5ad032dd2e3c8806e",
+      "n": 36,
+      "low_n": 6,
+      "low_rate": 0.16666666666666666,
+      "share_of_category_low": 0.045454545454545456
+    },
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "product_id": "a9516a079e37a9c9c36b9b78b10169e8",
+      "n": 26,
+      "low_n": 6,
+      "low_rate": 0.23076923076923078,
+      "share_of_category_low": 0.045454545454545456
+    },
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "product_id": "4c1bbc12438daec98a77243c2bf7a3ba",
+      "n": 16,
+      "low_n": 5,
+      "low_rate": 0.3125,
+      "share_of_category_low": 0.03787878787878788
+    },
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "product_id": "aba86c093ccdbac75b09111d57e50004",
+      "n": 36,
+      "low_n": 4,
+      "low_rate": 0.1111111111111111,
+      "share_of_category_low": 0.030303030303030304
+    },
+    {
+      "category": "office_furniture",
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "product_id": "b92a7304ebad1ca5b393b53b2de5c70a",
+      "n": 27,
+      "low_n": 4,
+      "low_rate": 0.14814814814814814,
+      "share_of_category_low": 0.030303030303030304
+    }
+  ],
+  "category_text": [
+    {
+      "n": 101,
+      "defects": 16,
+      "mismatch": 1,
+      "wrong_item": 6
+    }
+  ],
+  "scenarios": {
+    "relative_reduction_assumption": 0.2,
+    "fewer_late_month": 11.47,
+    "fewer_low_stars_month_if_gap_applies": 7.350178039404731,
+    "quality_excess_at_pooled_rate": 63.35648763206174,
+    "risk_gain": 1.3043478260869563
+  },
+  "queries": {
+    "kpi": "select * from kpi_executive",
+    "lanes": "select * from delivery_lane where late_n>=100 order by excess_late_days desc, lane limit 6",
+    "stages": "select * from delivery_stage_complete",
+    "states": "select * from delivery_state order by excess_late_days desc",
+    "quality": "select * from product_quality where on_time_rated_n>=100 order by on_time_low_rate desc, category limit 5",
+    "q_pool": "select sum(on_time_low_n)/sum(on_time_rated_n) as rate from product_quality",
+    "ratings": "select * from rating_delivery",
+    "rival": "select * from rating_rival_summary",
+    "scope": "select count(distinct purchase_month) as months, count(*) filter(where has_review_text) as text_n, count(*) filter(where review_score is not null and not has_review_text) as score_only, count(*) filter(where review_score is null) as unrated from reporting_orders",
+    "tail": "select sum(orders) as n from purchase_coverage where purchase_month >= date '2018-09-01'",
+    "nlp": "select * from ml_nlp_metrics order by positives desc,theme,model",
+    "themes": "select * from ml_themes",
+    "attribution": "select * from ml_attribution where cohort='All low-rated' order by definition,orders desc",
+    "clusters": "select * from ml_cluster_profiles where regexp_full_match(cluster,'C[0-9]+') order by low_rate desc",
+    "status_profiles": "select * from ml_cluster_profiles where not regexp_full_match(cluster,'C[0-9]+')",
+    "stability": "select * from ml_cluster_stability",
+    "forecast": "select * from ml_forecast_metrics order by series, method",
+    "risk": "select * from ml_late_metrics",
+    "matched_seller": "select * from lane_rj_mg_matched_seller",
+    "lane_stage": {
+      "query": "select * from delivery_lane_stage where lane=? order by p90_days desc",
+      "parameter": "SP \u2192 RJ"
+    },
+    "lane_rating": {
+      "query": "select is_late,avg(is_low_rating) as rate,count(is_low_rating) as n from reporting_orders where lane=? and is_late is not null group by is_late order by is_late",
+      "parameter": "SP \u2192 RJ"
+    },
+    "seller": {
+      "query": "select * from product_seller_concentration where category=? order by low_n desc,n desc limit 1",
+      "parameter": "office_furniture"
+    },
+    "products": {
+      "query": "select * from product_concentration where category=? order by low_n desc,n desc limit 5",
+      "parameter": "office_furniture"
+    },
+    "category_text": {
+      "query": "select count(*) as n,sum(defective) as defects,sum(description_mismatch) as mismatch,sum(wrong_item) as wrong_item from ml_review_orders m join reporting_orders o using(order_id) where o.category=? and o.item_count=1 and o.is_late=0 and o.is_low_rating=1 and m.has_text=1",
+      "parameter": "office_furniture"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+stage,rows,distinct_orders
+01 Orders source,99441,99441
+02 + customer,99441,99441
+03 + item rollup,99441,99441
+04 + payment rollup,99441,99441
+05 + canonical review,99441,99441
+06 + seller and calendar,99441,99441
+07 Reporting purchase window,99092,99092
